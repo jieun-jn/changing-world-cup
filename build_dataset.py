@@ -318,6 +318,29 @@ def build_country_year():
     return cy
 
 
+# ------------------------------------------------------------- economy window (Q9, Q10)
+def build_econ_window(tt, cy, span=4):
+    """One row per team-tournament x year from `span` years before to `span` after.
+    gdp_pc_index = GDP per capita as % of the tournament year (year 0 = 100)."""
+    base = tt[["tournament_id", "year", "competition", "team_code", "team_name", "confederation",
+               "econ_iso3", "econ_is_proxy", "is_host", "best_stage_rank", "stage_reached",
+               "final_position", "champion"]].dropna(subset=["econ_iso3"])
+    rows = base.loc[base.index.repeat(2 * span + 1)].copy()
+    rows["years_from_tournament"] = list(range(-span, span + 1)) * len(base)
+    rows["calendar_year"] = rows.year + rows.years_from_tournament
+    rows = rows.merge(cy[["iso3", "year", "gdp_per_capita_usd", "population"]].rename(
+        columns={"iso3": "econ_iso3", "year": "calendar_year"}), how="left", on=["econ_iso3", "calendar_year"])
+    y0 = rows[rows.years_from_tournament == 0].set_index(["tournament_id", "team_code"]).gdp_per_capita_usd
+    rows["gdp_pc_index"] = (100 * rows.gdp_per_capita_usd /
+                            rows.set_index(["tournament_id", "team_code"]).index.map(y0)).round(2)
+    fp = rows.final_position
+    rows["run_group"] = "Group stage exit"
+    rows.loc[rows.best_stage_rank.between(2, 4), "run_group"] = "Knockouts, out before semis"
+    rows.loc[rows.best_stage_rank >= 5, "run_group"] = "Semi-finalist"
+    rows.loc[fp <= 2, "run_group"] = "Finalist"
+    return rows.sort_values(["tournament_id", "team_code", "years_from_tournament"])
+
+
 def main():
     fetch()
     os.makedirs(OUT, exist_ok=True)
@@ -339,7 +362,8 @@ def main():
     tours["goals_per_match"] = (tours.goals / tours.matches).round(2)
 
     out = {"wc_matches": matches, "wc_team_matches": tm, "wc_events": ev,
-           "wc_team_tournaments": tt, "wc_tournaments": tours, "wc_teams": teams, "country_year": cy}
+           "wc_team_tournaments": tt, "wc_tournaments": tours, "wc_teams": teams, "country_year": cy,
+           "wc_econ_window": build_econ_window(tt, cy)}
     for name, df in out.items():
         df.to_csv(os.path.join(OUT, f"{name}.csv"), index=False)
         print(f"{name}: {len(df):,} rows x {df.shape[1]} cols")

@@ -12,10 +12,17 @@ In Colab: upload the script, then run `!python build_dataset.py raw tableau`.
 | wc_team_tournaments.csv | team per tournament (673) | stage_reached, final_position, champion, is_host, prior_appearances, foreign_manager (to 2022), population, gdp_per_capita_usd (tournament year) |
 | wc_tournaments.csv | tournament (31) | host, teams, matches, goals_per_match, champion |
 | wc_teams.csv | team (91) | team_code, confederation, econ_iso3, econ_is_proxy |
+| wc_econ_window.csv | team per tournament × year, 4 years before to 4 after (6,048) | years_from_tournament, gdp_per_capita_usd, gdp_pc_index (tournament year = 100), run_group, is_host |
 | country_year.csv | country per year, 1960–2025 | iso3, year, population, gdp_usd, gdp_per_capita_usd |
 
 In Tableau, relate the tables on `match_id`, `team_code` + `tournament_id`, and `econ_iso3` = `iso3` + `year`.
 For Q9/Q10 (GDP before and after a run or hosting), relate `wc_team_tournaments` to `country_year` on `econ_iso3` only and filter years.
+
+## Tableau workbook
+`workbook/The Changing World Cup.twbx` opens in Tableau Desktop or Tableau Public with the CSVs packaged inside.
+It has one worksheet per research question (Q3, Q6 and Q7 are placeholders until FIFA rankings and temperature data are added),
+each with a title and a caption that states the takeaway, plus two dashboards.
+Each sheet uses one CSV as its own data source. `python workbook/build_workbook.py` rebuilds a clean copy (it overwrites the .twbx).
 
 ## Cleaning decisions
 - One team code per country (Fjelstul's ISO-style codes). 2026 FIFA codes are mapped (GER→DEU, NED→NLD, SUI→CHE, KSA→SAU …). Cabo Verde, Curaçao, Jordan and Uzbekistan are added as debutants.
