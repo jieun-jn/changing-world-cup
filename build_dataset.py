@@ -4,6 +4,10 @@ Sources (all free and public):
   - Fjelstul World Cup Database  https://github.com/jfjelstul/worldcup  (men's 1930-2022, women's 1991-2019)
   - Worldcup26 (FIFA Training Centre post-match reports)  https://github.com/Alamyy/Worldcup26  (men's 2026)
   - World Bank GDP (NY.GDP.MKTP.CD) and population (SP.POP.TOTL), via the github.com/datasets mirrors
+  - FIFA men's world ranking before 2022 and before 2026, from the Kaggle dataset
+    "Football - FIFA World Cup, 1930 - 2026" by piterfm
+    https://www.kaggle.com/datasets/piterfm/fifa-football-world-cup
+    (files fifa_ranking_2022-10-06.csv and fifa_ranking_2026-06-08.csv)
   - Optional: Our World in Data annual surface temperature CSV, if you put it in raw/temperature.csv
 
 Run in Colab or locally:  python build_dataset.py [raw_dir] [out_dir]
@@ -13,6 +17,7 @@ import os
 import sys
 import urllib.request
 
+import numpy as np
 import pandas as pd
 
 RAW = sys.argv[1] if len(sys.argv) > 1 else "raw"
@@ -29,6 +34,10 @@ SOURCES = {
     "ctx/pop.csv": "https://raw.githubusercontent.com/datasets/population/main/data/population.csv",
     "ctx/gdp.csv": "https://raw.githubusercontent.com/datasets/gdp/main/data/gdp.csv",
 }
+# FIFA ranking snapshots from Kaggle: {file: (ranking date, World Cup year it comes before)}.
+KAGGLE = "https://www.kaggle.com/api/v1/datasets/download/piterfm/fifa-football-world-cup/"
+RANKINGS = {"fifa_ranking_2022-10-06.csv": ("2022-10-06", 2022),
+            "fifa_ranking_2026-06-08.csv": ("2026-06-08", 2026)}
 
 
 def fetch():
@@ -38,6 +47,16 @@ def fetch():
             os.makedirs(os.path.dirname(path), exist_ok=True)
             print("downloading", url)
             urllib.request.urlretrieve(url, path)
+    for f in RANKINGS:
+        path = os.path.join(RAW, "kaggle", f)
+        if not os.path.exists(path):
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            try:
+                print("downloading", KAGGLE + f)
+                urllib.request.urlretrieve(KAGGLE + f, path)
+            except Exception as e:  # Kaggle may ask you to sign in
+                print(f"  could not download {f} ({e}). Download it from "
+                      f"https://www.kaggle.com/datasets/piterfm/fifa-football-world-cup into {os.path.dirname(path)}")
 
 
 def read(rel):
@@ -318,6 +337,64 @@ def build_country_year():
     return cy
 
 
+# ------------------------------------------------------------- FIFA rankings (Q3)
+# FIFA codes that differ from the Fjelstul team codes used everywhere else.
+FIFA_TO_FJ = {**W26_TO_FJ,
+              "ANG": "AGO", "BUL": "BGR", "CHI": "CHL", "CRC": "CRI", "DEN": "DNK", "EQG": "GNQ",
+              "GRE": "GRC", "HON": "HND", "KUW": "KWT", "TOG": "TGO", "TPE": "TWN", "TRI": "TTO",
+              "UAE": "ARE"}
+
+
+def build_fifa_rankings(tt, teams):
+    """One row per team per ranking snapshot (2022 and 2026, 211 teams each).
+    Teams that played that World Cup carry their results, so one sheet can plot
+    pre-tournament rank against points earned. team_name matches wc_team_tournaments."""
+    out = []
+    for f, (date, year) in RANKINGS.items():
+        r = pd.read_csv(os.path.join(RAW, "kaggle", f))
+        r = r.rename(columns={"team": "fifa_name", "team_code": "fifa_code", "association": "confederation",
+                              "rank": "fifa_rank", "points": "fifa_points", "previous_rank": "fifa_previous_rank"})
+        r["team_code"] = r.fifa_code.map(FIFA_TO_FJ).fillna(r.fifa_code)
+        r["ranking_date"] = date
+        r["world_cup_year"] = year
+        wc = tt[(tt.year == year) & (tt.competition == "Men")][
+            ["team_code", "team_name", "matches", "wins", "draws", "goals_for", "goals_against",
+             "points", "best_stage_rank", "stage_reached", "is_host"]]
+        missing = set(wc.team_code) - set(r.team_code)
+        assert not missing, f"{year} World Cup teams with no FIFA ranking: {missing}"
+        r = r.merge(wc, how="left", on="team_code")
+        r["in_world_cup"] = r.team_name.notna()
+        # Name outside the World Cup: the dataset's name if the team ever played one, else FIFA's.
+        r["team_name"] = r.team_name.fillna(team_name(r.team_code, r.world_cup_year, teams)).fillna(r.fifa_name)
+        out.append(r)
+    r = pd.concat(out, ignore_index=True)
+    w = r.in_world_cup
+    r.loc[w, "losses"] = r.matches - r.wins - r.draws
+    r.loc[w, "goal_diff"] = r.goals_for - r.goals_against
+    r.loc[w, "points_per_match"] = (r.points / r.matches).round(2)
+    # Rank among the teams at that World Cup (1 = best ranked) and an underdog flag (bottom half of the field).
+    r.loc[w, "rank_in_field"] = r[w].groupby("world_cup_year").fifa_rank.rank(method="min")
+    field = r[w].groupby("world_cup_year").team_code.transform("count")
+    r.loc[w, "is_underdog"] = r.loc[w, "rank_in_field"] > field / 2
+    # Points expected from rank: a straight line of points on FIFA rank, fitted per World Cup.
+    for y, g in r[w].groupby("world_cup_year"):
+        slope, icept = np.polyfit(g.fifa_rank, g.points, 1)
+        r.loc[g.index, "expected_points"] = (icept + slope * g.fifa_rank).round(2)
+    r["points_vs_expected"] = (r.points - r.expected_points).round(2)
+    r.loc[w, "result_vs_rank"] = "As expected"
+    r.loc[r.points_vs_expected >= 2, "result_vs_rank"] = "Overperformed"
+    r.loc[r.points_vs_expected <= -2, "result_vs_rank"] = "Underperformed"
+    for c in ["rank_in_field", "matches", "wins", "draws", "losses", "goals_for", "goals_against", "goal_diff",
+              "points", "best_stage_rank"]:
+        r[c] = r[c].astype("Int64")
+    cols = ["world_cup_year", "ranking_date", "team_code", "team_name", "fifa_code", "fifa_name", "confederation",
+            "fifa_rank", "fifa_points", "fifa_previous_rank", "in_world_cup", "is_host", "rank_in_field",
+            "is_underdog", "matches", "wins", "draws", "losses", "goals_for", "goals_against", "goal_diff",
+            "points", "points_per_match", "best_stage_rank", "stage_reached", "expected_points",
+            "points_vs_expected", "result_vs_rank"]
+    return r[cols].sort_values(["world_cup_year", "fifa_rank"])
+
+
 def main():
     fetch()
     os.makedirs(OUT, exist_ok=True)
@@ -343,6 +420,10 @@ def main():
     for name, df in out.items():
         df.to_csv(os.path.join(OUT, f"{name}.csv"), index=False)
         print(f"{name}: {len(df):,} rows x {df.shape[1]} cols")
+
+    fifa = build_fifa_rankings(tt, teams)
+    fifa.to_csv(os.path.join(OUT, "fifa_rankings.csv"), index=False)
+    print(f"fifa_rankings: {len(fifa):,} rows x {fifa.shape[1]} cols")
 
 
 if __name__ == "__main__":

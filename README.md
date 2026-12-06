@@ -13,8 +13,10 @@ In Colab: upload the script, then run `!python build_dataset.py raw tableau`.
 | wc_tournaments.csv | tournament (31) | host, teams, matches, goals_per_match, champion |
 | wc_teams.csv | team (91) | team_code, confederation, econ_iso3, econ_is_proxy |
 | country_year.csv | country per year, 1960–2025 | iso3, year, population, gdp_usd, gdp_per_capita_usd |
+| fifa_rankings.csv | team per FIFA ranking snapshot (422: 211 teams before 2022 and before 2026) | world_cup_year, team_code, team_name, fifa_rank, fifa_points, in_world_cup, rank_in_field, is_underdog, points, points_per_match, stage_reached, expected_points, points_vs_expected, result_vs_rank |
 
 In Tableau, relate the tables on `match_id`, `team_code` + `tournament_id`, and `econ_iso3` = `iso3` + `year`.
+For Q3 (did the 48-team format help underdogs?), `fifa_rankings.csv` is enough on its own: filter `in_world_cup` = True and plot `fifa_rank` against `points`.
 For Q9/Q10 (GDP before and after a run or hosting), relate `wc_team_tournaments` to `country_year` on `econ_iso3` only and filter years.
 
 ## Cleaning decisions
@@ -25,9 +27,13 @@ For Q9/Q10 (GDP before and after a run or hosting), relate `wc_team_tournaments`
 - Own goals count for the team that benefited, in both sources.
 - GDP and population: England, Scotland, Wales and Northern Ireland use the UK. The Soviet Union, Yugoslavia, Czechoslovakia and East Germany use their successor states (`econ_is_proxy` = TRUE). World Bank data starts in 1960. GDP per capita = GDP ÷ population, in current US$.
 - Kickoff times are local.
+- FIFA rankings come from the Kaggle dataset [Football - FIFA World Cup, 1930 - 2026](https://www.kaggle.com/datasets/piterfm/fifa-football-world-cup) (piterfm): the ranking of 6 Oct 2022 (last before Qatar 2022) and of 8 Jun 2026 (last before 2026). FIFA codes are mapped to the team codes above (GER→DEU, NED→NLD, CRC→CRI …), and `team_name` is the same as in wc_team_tournaments, so the two tables join on `team_code` + `world_cup_year` = `year`, or on `team_name`. `fifa_name` keeps FIFA's own spelling.
+- In fifa_rankings, `points` counts every match the team played (3 for a win, 1 for a draw, a shootout counts as a draw). `rank_in_field` ranks the teams at that World Cup from 1 (best ranked); `is_underdog` = the bottom half of the field. `expected_points` comes from a straight line of points on FIFA rank, fitted separately for 2022 and 2026; `result_vs_rank` is "Overperformed" or "Underperformed" when a team finished 2 or more points above or below that line.
 
 ## Known gaps
 - Women's 2023 World Cup is not in Fjelstul.
 - 2026: no penalty-goal flag, no city or country per venue, and extra time is only marked when a match went to penalties.
 - Temperature: drop OWID's `average-annual-surface-temperature.csv` into `raw/temperature.csv` and rerun. The script then adds `avg_temp_c` to country_year.
 - 2026 managers are not included.
+- Fjelstul names DR Congo "Zaire" and Indonesia "Dutch East Indies" in every year. fifa_rankings keeps those names so it matches the other tables; use `fifa_name` for the modern name.
+- Kaggle may ask you to sign in before the script can download the rankings. If so, download the two `fifa_ranking_*.csv` files from the Kaggle page into `raw/kaggle/` and rerun.
