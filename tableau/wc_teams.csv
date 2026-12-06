@@ -1,0 +1,92 @@
+team_code,team_name,region_name,confederation_code,econ_iso3,econ_is_proxy
+DZA,Algeria,Africa,CAF,DZA,False
+AGO,Angola,Africa,CAF,AGO,False
+ARG,Argentina,South America,CONMEBOL,ARG,False
+AUS,Australia,Oceania,AFC,AUS,False
+AUT,Austria,Europe,UEFA,AUT,False
+BEL,Belgium,Europe,UEFA,BEL,False
+BOL,Bolivia,South America,CONMEBOL,BOL,False
+BIH,Bosnia and Herzegovina,Europe,UEFA,BIH,False
+BRA,Brazil,South America,CONMEBOL,BRA,False
+BGR,Bulgaria,Europe,UEFA,BGR,False
+CMR,Cameroon,Africa,CAF,CMR,False
+CAN,Canada,North America,CONCACAF,CAN,False
+CHL,Chile,South America,CONMEBOL,CHL,False
+CHN,China,East Asia,AFC,CHN,False
+TWN,Chinese Taipei,East Asia,AFC,,False
+COL,Colombia,South America,CONMEBOL,COL,False
+CRI,Costa Rica,Central America,CONCACAF,CRI,False
+HRV,Croatia,Europe,UEFA,HRV,False
+CUB,Cuba,Caribbean,CONCACAF,CUB,False
+CZE,Czech Republic,Europe,UEFA,CZE,False
+CSK,Czechoslovakia,Europe,UEFA,CZE,True
+DNK,Denmark,Europe,UEFA,DNK,False
+IDN,Dutch East Indies,South East Asia,AFC,IDN,False
+DDR,East Germany,Europe,UEFA,DEU,True
+ECU,Ecuador,South America,CONMEBOL,ECU,False
+EGY,Egypt,Africa,CAF,EGY,False
+SLV,El Salvador,Central America,CONCACAF,SLV,False
+ENG,England,Europe,UEFA,GBR,True
+GNQ,Equatorial Guinea,Africa,CAF,GNQ,False
+FRA,France,Europe,UEFA,FRA,False
+DEU,Germany,Europe,UEFA,DEU,False
+GHA,Ghana,Africa,CAF,GHA,False
+GRC,Greece,Europe,UEFA,GRC,False
+HTI,Haiti,Caribbean,CONCACAF,HTI,False
+HND,Honduras,Central America,CONCACAF,HND,False
+HUN,Hungary,Europe,UEFA,HUN,False
+ISL,Iceland,Europe,UEFA,ISL,False
+IRN,Iran,Middle East,AFC,IRN,False
+IRQ,Iraq,Middle East,AFC,IRQ,False
+ISR,Israel,Middle East,UEFA,ISR,False
+ITA,Italy,Europe,UEFA,ITA,False
+CIV,Ivory Coast,Africa,CAF,CIV,False
+JAM,Jamaica,Caribbean,CONCACAF,JAM,False
+JPN,Japan,East Asia,AFC,JPN,False
+KWT,Kuwait,Middle East,AFC,KWT,False
+MEX,Mexico,North America,CONCACAF,MEX,False
+MAR,Morocco,Africa,CAF,MAR,False
+NLD,Netherlands,Europe,UEFA,NLD,False
+NZL,New Zealand,Oceania,OFC,NZL,False
+NGA,Nigeria,Africa,CAF,NGA,False
+PRK,North Korea,East Asia,AFC,PRK,False
+NIR,Northern Ireland,Europe,UEFA,GBR,True
+NOR,Norway,Europe,UEFA,NOR,False
+PAN,Panama,Central America,CONCACAF,PAN,False
+PRY,Paraguay,South America,CONMEBOL,PRY,False
+PER,Peru,South America,CONMEBOL,PER,False
+POL,Poland,Europe,UEFA,POL,False
+PRT,Portugal,Europe,UEFA,PRT,False
+QAT,Qatar,Middle East,AFC,QAT,False
+IRL,Republic of Ireland,Europe,UEFA,IRL,False
+ROU,Romania,Europe,UEFA,ROU,False
+RUS,Russia,"Europe, Asia",UEFA,RUS,False
+SAU,Saudi Arabia,Middle East,AFC,SAU,False
+SCO,Scotland,Europe,UEFA,GBR,True
+SEN,Senegal,Africa,CAF,SEN,False
+SRB,Serbia,Europe,UEFA,SRB,False
+SCG,Serbia and Montenegro,Europe,UEFA,SRB,True
+SVK,Slovakia,Europe,UEFA,SVK,False
+SVN,Slovenia,Europe,UEFA,SVN,False
+ZAF,South Africa,Africa,CAF,ZAF,False
+KOR,South Korea,East Asia,AFC,KOR,False
+SUN,Soviet Union,"Europe, Asia",UEFA,RUS,True
+ESP,Spain,Europe,UEFA,ESP,False
+SWE,Sweden,Europe,UEFA,SWE,False
+CHE,Switzerland,Europe,UEFA,CHE,False
+THA,Thailand,South East Asia,AFC,THA,False
+TGO,Togo,Africa,CAF,TGO,False
+TTO,Trinidad and Tobago,Caribbean,CONCACAF,TTO,False
+TUN,Tunisia,Africa,CAF,TUN,False
+TUR,Turkey,"Europe, Asia",UEFA,TUR,False
+UKR,Ukraine,Europe,UEFA,UKR,False
+ARE,United Arab Emirates,Middle East,AFC,ARE,False
+USA,United States,North America,CONCACAF,USA,False
+URY,Uruguay,South America,CONMEBOL,URY,False
+WAL,Wales,Europe,UEFA,GBR,True
+YUG,Yugoslavia,Europe,UEFA,SRB,True
+COD,Zaire,Africa,CAF,COD,False
+CPV,Cabo Verde,Africa,CAF,CPV,False
+CUW,Curaçao,North America,CONCACAF,CUW,False
+JOR,Jordan,Asia,AFC,JOR,False
+UZB,Uzbekistan,Asia,AFC,UZB,False
