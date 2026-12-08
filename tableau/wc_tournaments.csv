@@ -1,32 +1,35 @@
-tournament_id,year,competition,host_country,teams,matches,goals,champion,goals_per_match
-WC-1930,1930,Men,Uruguay,13,18,70,Uruguay,3.89
-WC-1934,1934,Men,Italy,16,17,70,Italy,4.12
-WC-1938,1938,Men,France,15,18,84,Italy,4.67
-WC-1950,1950,Men,Brazil,13,22,88,Uruguay,4.0
-WC-1954,1954,Men,Switzerland,16,26,140,West Germany,5.38
-WC-1958,1958,Men,Sweden,16,35,126,Brazil,3.6
-WC-1962,1962,Men,Chile,16,32,89,Brazil,2.78
-WC-1966,1966,Men,England,16,32,89,England,2.78
-WC-1970,1970,Men,Mexico,16,32,95,Brazil,2.97
-WC-1974,1974,Men,West Germany,16,38,97,West Germany,2.55
-WC-1978,1978,Men,Argentina,16,38,102,Argentina,2.68
-WC-1982,1982,Men,Spain,24,52,146,Italy,2.81
-WC-1986,1986,Men,Mexico,24,52,132,Argentina,2.54
-WC-1990,1990,Men,Italy,24,52,115,West Germany,2.21
-WC-1991,1991,Women,China,12,26,99,United States,3.81
-WC-1994,1994,Men,United States,24,52,141,Brazil,2.71
-WC-1995,1995,Women,Sweden,12,26,99,Norway,3.81
-WC-1998,1998,Men,France,32,64,171,France,2.67
-WC-1999,1999,Women,United States,16,32,123,United States,3.84
-WC-2002,2002,Men,"Korea, Japan",32,64,161,Brazil,2.52
-WC-2003,2003,Women,United States,16,32,107,Germany,3.34
-WC-2006,2006,Men,Germany,32,64,147,Italy,2.3
-WC-2007,2007,Women,China,16,32,111,Germany,3.47
-WC-2010,2010,Men,South Africa,32,64,145,Spain,2.27
-WC-2011,2011,Women,Germany,16,32,86,Japan,2.69
-WC-2014,2014,Men,Brazil,32,64,171,Germany,2.67
-WC-2015,2015,Women,Canada,24,52,146,United States,2.81
-WC-2018,2018,Men,Russia,32,64,169,France,2.64
-WC-2019,2019,Women,France,24,52,146,United States,2.81
-WC-2022,2022,Men,Qatar,32,64,172,Argentina,2.69
-WC-2026,2026,Men,"Canada, Mexico, United States",48,104,308,Spain,2.96
+tournament_id,year,competition,host_country,teams,matches,goals,champion,goals_per_match,status
+WC-1930,1930,Men,Uruguay,13,18,70,Uruguay,3.89,Played
+WC-1934,1934,Men,Italy,16,17,70,Italy,4.12,Played
+WC-1938,1938,Men,France,15,18,84,Italy,4.67,Played
+WC-1950,1950,Men,Brazil,13,22,88,Uruguay,4.0,Played
+WC-1954,1954,Men,Switzerland,16,26,140,West Germany,5.38,Played
+WC-1958,1958,Men,Sweden,16,35,126,Brazil,3.6,Played
+WC-1962,1962,Men,Chile,16,32,89,Brazil,2.78,Played
+WC-1966,1966,Men,England,16,32,89,England,2.78,Played
+WC-1970,1970,Men,Mexico,16,32,95,Brazil,2.97,Played
+WC-1974,1974,Men,West Germany,16,38,97,West Germany,2.55,Played
+WC-1978,1978,Men,Argentina,16,38,102,Argentina,2.68,Played
+WC-1982,1982,Men,Spain,24,52,146,Italy,2.81,Played
+WC-1986,1986,Men,Mexico,24,52,132,Argentina,2.54,Played
+WC-1990,1990,Men,Italy,24,52,115,West Germany,2.21,Played
+WC-1991,1991,Women,China,12,26,99,United States,3.81,Played
+WC-1994,1994,Men,United States,24,52,141,Brazil,2.71,Played
+WC-1995,1995,Women,Sweden,12,26,99,Norway,3.81,Played
+WC-1998,1998,Men,France,32,64,171,France,2.67,Played
+WC-1999,1999,Women,United States,16,32,123,United States,3.84,Played
+WC-2002,2002,Men,"Korea, Japan",32,64,161,Brazil,2.52,Played
+WC-2003,2003,Women,United States,16,32,107,Germany,3.34,Played
+WC-2006,2006,Men,Germany,32,64,147,Italy,2.3,Played
+WC-2007,2007,Women,China,16,32,111,Germany,3.47,Played
+WC-2010,2010,Men,South Africa,32,64,145,Spain,2.27,Played
+WC-2011,2011,Women,Germany,16,32,86,Japan,2.69,Played
+WC-2014,2014,Men,Brazil,32,64,171,Germany,2.67,Played
+WC-2015,2015,Women,Canada,24,52,146,United States,2.81,Played
+WC-2018,2018,Men,Russia,32,64,169,France,2.64,Played
+WC-2019,2019,Women,France,24,52,146,United States,2.81,Played
+WC-2022,2022,Men,Qatar,32,64,172,Argentina,2.69,Played
+WC-2023,2023,Women,"Australia, New Zealand",32,64,164,Spain,2.56,Played
+WC-2026,2026,Men,"Canada, Mexico, United States",48,104,308,Spain,2.96,Played
+WC-2027,2027,Women,Brazil,32,,,,,Planned
+WC-2031,2031,Women,"United States, Mexico, Costa Rica, Jamaica",48,,,,,Planned

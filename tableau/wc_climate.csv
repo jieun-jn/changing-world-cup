@@ -1,0 +1,638 @@
+tournament_id,year,competition,team_code,team_name,confederation,home_temp_c,host_temp_c,temp_gap_c,climate_group,matches,wins,draws,points
+WC-1930,1930,Men,ARG,Argentina,CONMEBOL,14.69,17.51,2.82,Similar climate (within 5°C),5,4,0,12
+WC-1930,1930,Men,BEL,Belgium,UEFA,10.31,17.51,7.2,Warmer host (5°C+ hotter than home),2,0,0,0
+WC-1930,1930,Men,BOL,Bolivia,CONMEBOL,20.27,17.51,-2.76,Similar climate (within 5°C),2,0,0,0
+WC-1930,1930,Men,BRA,Brazil,CONMEBOL,25.0,17.51,-7.49,Cooler host (5°C+ colder than home),2,1,0,3
+WC-1930,1930,Men,CHL,Chile,CONMEBOL,9.09,17.51,8.42,Warmer host (5°C+ hotter than home),3,2,0,6
+WC-1930,1930,Men,FRA,France,UEFA,13.44,17.51,4.07,Similar climate (within 5°C),3,1,0,3
+WC-1930,1930,Men,MEX,Mexico,CONCACAF,20.86,17.51,-3.35,Similar climate (within 5°C),3,0,0,0
+WC-1930,1930,Men,PER,Peru,CONMEBOL,18.8,17.51,-1.29,Similar climate (within 5°C),2,0,0,0
+WC-1930,1930,Men,PRY,Paraguay,CONMEBOL,23.9,17.51,-6.39,Cooler host (5°C+ colder than home),2,1,0,3
+WC-1930,1930,Men,ROU,Romania,UEFA,9.99,17.51,7.52,Warmer host (5°C+ hotter than home),2,1,0,3
+WC-1930,1930,Men,USA,United States,CONCACAF,9.59,17.51,7.92,Warmer host (5°C+ hotter than home),3,2,0,6
+WC-1930,1930,Men,YUG,Yugoslavia,UEFA,11.17,17.51,6.34,Warmer host (5°C+ hotter than home),3,2,0,6
+WC-1934,1934,Men,ARG,Argentina,CONMEBOL,14.69,13.1,-1.59,Similar climate (within 5°C),1,0,0,0
+WC-1934,1934,Men,AUT,Austria,UEFA,6.86,13.1,6.24,Warmer host (5°C+ hotter than home),4,2,0,6
+WC-1934,1934,Men,BEL,Belgium,UEFA,10.31,13.1,2.79,Similar climate (within 5°C),1,0,0,0
+WC-1934,1934,Men,BRA,Brazil,CONMEBOL,25.0,13.1,-11.9,Cooler host (5°C+ colder than home),1,0,0,0
+WC-1934,1934,Men,CHE,Switzerland,UEFA,5.58,13.1,7.52,Warmer host (5°C+ hotter than home),2,1,0,3
+WC-1934,1934,Men,CSK,Czechoslovakia,UEFA,8.55,13.1,4.55,Similar climate (within 5°C),4,3,0,9
+WC-1934,1934,Men,DEU,West Germany,UEFA,9.4,13.1,3.7,Similar climate (within 5°C),4,3,0,9
+WC-1934,1934,Men,EGY,Egypt,CAF,23.05,13.1,-9.95,Cooler host (5°C+ colder than home),1,0,0,0
+WC-1934,1934,Men,ESP,Spain,UEFA,14.18,13.1,-1.08,Similar climate (within 5°C),3,1,1,4
+WC-1934,1934,Men,FRA,France,UEFA,13.44,13.1,-0.34,Similar climate (within 5°C),1,0,0,0
+WC-1934,1934,Men,HUN,Hungary,UEFA,11.3,13.1,1.8,Similar climate (within 5°C),2,1,0,3
+WC-1934,1934,Men,NLD,Netherlands,UEFA,10.47,13.1,2.63,Similar climate (within 5°C),1,0,0,0
+WC-1934,1934,Men,ROU,Romania,UEFA,9.99,13.1,3.11,Similar climate (within 5°C),1,0,0,0
+WC-1934,1934,Men,SWE,Sweden,UEFA,3.79,13.1,9.31,Warmer host (5°C+ hotter than home),2,1,0,3
+WC-1934,1934,Men,USA,United States,CONCACAF,9.59,13.1,3.51,Similar climate (within 5°C),1,0,0,0
+WC-1938,1938,Men,BEL,Belgium,UEFA,10.31,13.44,3.13,Similar climate (within 5°C),1,0,0,0
+WC-1938,1938,Men,BRA,Brazil,CONMEBOL,25.0,13.44,-11.56,Cooler host (5°C+ colder than home),5,3,1,10
+WC-1938,1938,Men,CHE,Switzerland,UEFA,5.58,13.44,7.86,Warmer host (5°C+ hotter than home),3,1,1,4
+WC-1938,1938,Men,CSK,Czechoslovakia,UEFA,8.55,13.44,4.89,Similar climate (within 5°C),3,1,1,4
+WC-1938,1938,Men,CUB,Cuba,CONCACAF,25.49,13.44,-12.05,Cooler host (5°C+ colder than home),3,1,1,4
+WC-1938,1938,Men,DEU,West Germany,UEFA,9.4,13.44,4.04,Similar climate (within 5°C),2,0,1,1
+WC-1938,1938,Men,HUN,Hungary,UEFA,11.3,13.44,2.14,Similar climate (within 5°C),4,3,0,9
+WC-1938,1938,Men,IDN,Dutch East Indies,AFC,25.13,13.44,-11.69,Cooler host (5°C+ colder than home),1,0,0,0
+WC-1938,1938,Men,ITA,Italy,UEFA,13.1,13.44,0.34,Similar climate (within 5°C),4,4,0,12
+WC-1938,1938,Men,NLD,Netherlands,UEFA,10.47,13.44,2.97,Similar climate (within 5°C),1,0,0,0
+WC-1938,1938,Men,NOR,Norway,UEFA,0.86,13.44,12.58,Warmer host (5°C+ hotter than home),1,0,0,0
+WC-1938,1938,Men,POL,Poland,UEFA,8.75,13.44,4.69,Similar climate (within 5°C),1,0,0,0
+WC-1938,1938,Men,ROU,Romania,UEFA,9.99,13.44,3.45,Similar climate (within 5°C),2,0,1,1
+WC-1938,1938,Men,SWE,Sweden,UEFA,3.79,13.44,9.65,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-1950,1950,Men,BOL,Bolivia,CONMEBOL,20.27,25.0,4.73,Similar climate (within 5°C),1,0,0,0
+WC-1950,1950,Men,CHE,Switzerland,UEFA,5.58,25.0,19.42,Warmer host (5°C+ hotter than home),3,1,1,4
+WC-1950,1950,Men,CHL,Chile,CONMEBOL,9.09,25.0,15.91,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-1950,1950,Men,ENG,England,UEFA,9.42,25.0,15.58,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-1950,1950,Men,ESP,Spain,UEFA,14.18,25.0,10.82,Warmer host (5°C+ hotter than home),6,3,1,10
+WC-1950,1950,Men,ITA,Italy,UEFA,13.1,25.0,11.9,Warmer host (5°C+ hotter than home),2,1,0,3
+WC-1950,1950,Men,MEX,Mexico,CONCACAF,20.86,25.0,4.14,Similar climate (within 5°C),3,0,0,0
+WC-1950,1950,Men,PRY,Paraguay,CONMEBOL,23.9,25.0,1.1,Similar climate (within 5°C),2,0,1,1
+WC-1950,1950,Men,SWE,Sweden,UEFA,3.79,25.0,21.21,Warmer host (5°C+ hotter than home),5,2,1,7
+WC-1950,1950,Men,URY,Uruguay,CONMEBOL,17.51,25.0,7.49,Warmer host (5°C+ hotter than home),4,3,1,10
+WC-1950,1950,Men,USA,United States,CONCACAF,9.59,25.0,15.41,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-1950,1950,Men,YUG,Yugoslavia,UEFA,11.17,25.0,13.83,Warmer host (5°C+ hotter than home),3,2,0,6
+WC-1954,1954,Men,AUT,Austria,UEFA,6.86,5.58,-1.28,Similar climate (within 5°C),5,4,0,12
+WC-1954,1954,Men,BEL,Belgium,UEFA,10.31,5.58,-4.73,Similar climate (within 5°C),2,0,1,1
+WC-1954,1954,Men,BRA,Brazil,CONMEBOL,25.0,5.58,-19.42,Cooler host (5°C+ colder than home),3,1,1,4
+WC-1954,1954,Men,CSK,Czechoslovakia,UEFA,8.55,5.58,-2.97,Similar climate (within 5°C),2,0,0,0
+WC-1954,1954,Men,DEU,West Germany,UEFA,9.4,5.58,-3.82,Similar climate (within 5°C),6,5,0,15
+WC-1954,1954,Men,ENG,England,UEFA,9.42,5.58,-3.84,Similar climate (within 5°C),3,1,1,4
+WC-1954,1954,Men,FRA,France,UEFA,13.44,5.58,-7.86,Cooler host (5°C+ colder than home),2,1,0,3
+WC-1954,1954,Men,HUN,Hungary,UEFA,11.3,5.58,-5.72,Cooler host (5°C+ colder than home),5,4,0,12
+WC-1954,1954,Men,ITA,Italy,UEFA,13.1,5.58,-7.52,Cooler host (5°C+ colder than home),3,1,0,3
+WC-1954,1954,Men,KOR,South Korea,AFC,12.41,5.58,-6.83,Cooler host (5°C+ colder than home),2,0,0,0
+WC-1954,1954,Men,MEX,Mexico,CONCACAF,20.86,5.58,-15.28,Cooler host (5°C+ colder than home),2,0,0,0
+WC-1954,1954,Men,SCO,Scotland,UEFA,9.42,5.58,-3.84,Similar climate (within 5°C),2,0,0,0
+WC-1954,1954,Men,TUR,Turkey,UEFA,11.64,5.58,-6.06,Cooler host (5°C+ colder than home),3,1,0,3
+WC-1954,1954,Men,URY,Uruguay,CONMEBOL,17.51,5.58,-11.93,Cooler host (5°C+ colder than home),5,3,0,9
+WC-1954,1954,Men,YUG,Yugoslavia,UEFA,11.17,5.58,-5.59,Cooler host (5°C+ colder than home),3,1,1,4
+WC-1958,1958,Men,ARG,Argentina,CONMEBOL,14.69,3.79,-10.9,Cooler host (5°C+ colder than home),3,1,0,3
+WC-1958,1958,Men,AUT,Austria,UEFA,6.86,3.79,-3.07,Similar climate (within 5°C),3,0,1,1
+WC-1958,1958,Men,BRA,Brazil,CONMEBOL,25.0,3.79,-21.21,Cooler host (5°C+ colder than home),6,5,1,16
+WC-1958,1958,Men,CSK,Czechoslovakia,UEFA,8.55,3.79,-4.76,Similar climate (within 5°C),4,1,1,4
+WC-1958,1958,Men,DEU,West Germany,UEFA,9.4,3.79,-5.61,Cooler host (5°C+ colder than home),6,2,2,8
+WC-1958,1958,Men,ENG,England,UEFA,9.42,3.79,-5.63,Cooler host (5°C+ colder than home),4,0,3,3
+WC-1958,1958,Men,FRA,France,UEFA,13.44,3.79,-9.65,Cooler host (5°C+ colder than home),6,4,0,12
+WC-1958,1958,Men,HUN,Hungary,UEFA,11.3,3.79,-7.51,Cooler host (5°C+ colder than home),4,1,1,4
+WC-1958,1958,Men,MEX,Mexico,CONCACAF,20.86,3.79,-17.07,Cooler host (5°C+ colder than home),3,0,1,1
+WC-1958,1958,Men,NIR,Northern Ireland,UEFA,9.42,3.79,-5.63,Cooler host (5°C+ colder than home),5,2,1,7
+WC-1958,1958,Men,PRY,Paraguay,CONMEBOL,23.9,3.79,-20.11,Cooler host (5°C+ colder than home),3,1,1,4
+WC-1958,1958,Men,SCO,Scotland,UEFA,9.42,3.79,-5.63,Cooler host (5°C+ colder than home),3,0,1,1
+WC-1958,1958,Men,SUN,Soviet Union,UEFA,-3.52,3.79,7.31,Warmer host (5°C+ hotter than home),5,2,1,7
+WC-1958,1958,Men,WAL,Wales,UEFA,9.42,3.79,-5.63,Cooler host (5°C+ colder than home),5,1,3,6
+WC-1958,1958,Men,YUG,Yugoslavia,UEFA,11.17,3.79,-7.38,Cooler host (5°C+ colder than home),4,1,2,5
+WC-1962,1962,Men,ARG,Argentina,CONMEBOL,14.69,9.09,-5.6,Cooler host (5°C+ colder than home),3,1,1,4
+WC-1962,1962,Men,BGR,Bulgaria,UEFA,11.44,9.09,-2.35,Similar climate (within 5°C),3,0,1,1
+WC-1962,1962,Men,BRA,Brazil,CONMEBOL,25.0,9.09,-15.91,Cooler host (5°C+ colder than home),6,5,1,16
+WC-1962,1962,Men,CHE,Switzerland,UEFA,5.58,9.09,3.51,Similar climate (within 5°C),3,0,0,0
+WC-1962,1962,Men,COL,Colombia,CONMEBOL,23.86,9.09,-14.77,Cooler host (5°C+ colder than home),3,0,1,1
+WC-1962,1962,Men,CSK,Czechoslovakia,UEFA,8.55,9.09,0.54,Similar climate (within 5°C),6,3,1,10
+WC-1962,1962,Men,DEU,West Germany,UEFA,9.4,9.09,-0.31,Similar climate (within 5°C),4,2,1,7
+WC-1962,1962,Men,ENG,England,UEFA,9.42,9.09,-0.33,Similar climate (within 5°C),4,1,1,4
+WC-1962,1962,Men,ESP,Spain,UEFA,14.18,9.09,-5.09,Cooler host (5°C+ colder than home),3,1,0,3
+WC-1962,1962,Men,HUN,Hungary,UEFA,11.3,9.09,-2.21,Similar climate (within 5°C),4,2,1,7
+WC-1962,1962,Men,ITA,Italy,UEFA,13.1,9.09,-4.01,Similar climate (within 5°C),3,1,1,4
+WC-1962,1962,Men,MEX,Mexico,CONCACAF,20.86,9.09,-11.77,Cooler host (5°C+ colder than home),3,1,0,3
+WC-1962,1962,Men,SUN,Soviet Union,UEFA,-3.52,9.09,12.61,Warmer host (5°C+ hotter than home),4,2,1,7
+WC-1962,1962,Men,URY,Uruguay,CONMEBOL,17.51,9.09,-8.42,Cooler host (5°C+ colder than home),3,1,0,3
+WC-1962,1962,Men,YUG,Yugoslavia,UEFA,11.17,9.09,-2.08,Similar climate (within 5°C),6,3,0,9
+WC-1966,1966,Men,ARG,Argentina,CONMEBOL,14.69,9.42,-5.27,Cooler host (5°C+ colder than home),4,2,1,7
+WC-1966,1966,Men,BGR,Bulgaria,UEFA,11.44,9.42,-2.02,Similar climate (within 5°C),3,0,0,0
+WC-1966,1966,Men,BRA,Brazil,CONMEBOL,25.0,9.42,-15.58,Cooler host (5°C+ colder than home),3,1,0,3
+WC-1966,1966,Men,CHE,Switzerland,UEFA,5.58,9.42,3.84,Similar climate (within 5°C),3,0,0,0
+WC-1966,1966,Men,CHL,Chile,CONMEBOL,9.09,9.42,0.33,Similar climate (within 5°C),3,0,1,1
+WC-1966,1966,Men,DEU,West Germany,UEFA,9.4,9.42,0.02,Similar climate (within 5°C),6,4,1,13
+WC-1966,1966,Men,ESP,Spain,UEFA,14.18,9.42,-4.76,Similar climate (within 5°C),3,1,0,3
+WC-1966,1966,Men,FRA,France,UEFA,13.44,9.42,-4.02,Similar climate (within 5°C),3,0,1,1
+WC-1966,1966,Men,HUN,Hungary,UEFA,11.3,9.42,-1.88,Similar climate (within 5°C),4,2,0,6
+WC-1966,1966,Men,ITA,Italy,UEFA,13.1,9.42,-3.68,Similar climate (within 5°C),3,1,0,3
+WC-1966,1966,Men,MEX,Mexico,CONCACAF,20.86,9.42,-11.44,Cooler host (5°C+ colder than home),3,0,2,2
+WC-1966,1966,Men,PRK,North Korea,AFC,7.17,9.42,2.25,Similar climate (within 5°C),4,1,1,4
+WC-1966,1966,Men,PRT,Portugal,UEFA,15.34,9.42,-5.92,Cooler host (5°C+ colder than home),6,5,0,15
+WC-1966,1966,Men,SUN,Soviet Union,UEFA,-3.52,9.42,12.94,Warmer host (5°C+ hotter than home),6,4,0,12
+WC-1966,1966,Men,URY,Uruguay,CONMEBOL,17.51,9.42,-8.09,Cooler host (5°C+ colder than home),4,1,2,5
+WC-1970,1970,Men,BEL,Belgium,UEFA,10.31,20.86,10.55,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-1970,1970,Men,BGR,Bulgaria,UEFA,11.44,20.86,9.42,Warmer host (5°C+ hotter than home),3,0,1,1
+WC-1970,1970,Men,BRA,Brazil,CONMEBOL,25.0,20.86,-4.14,Similar climate (within 5°C),6,6,0,18
+WC-1970,1970,Men,CSK,Czechoslovakia,UEFA,8.55,20.86,12.31,Warmer host (5°C+ hotter than home),3,0,0,0
+WC-1970,1970,Men,DEU,West Germany,UEFA,9.4,20.86,11.46,Warmer host (5°C+ hotter than home),6,5,0,15
+WC-1970,1970,Men,ENG,England,UEFA,9.42,20.86,11.44,Warmer host (5°C+ hotter than home),4,2,0,6
+WC-1970,1970,Men,ISR,Israel,UEFA,20.29,20.86,0.57,Similar climate (within 5°C),3,0,2,2
+WC-1970,1970,Men,ITA,Italy,UEFA,13.1,20.86,7.76,Warmer host (5°C+ hotter than home),6,3,2,11
+WC-1970,1970,Men,MAR,Morocco,CAF,18.44,20.86,2.42,Similar climate (within 5°C),3,0,1,1
+WC-1970,1970,Men,PER,Peru,CONMEBOL,18.8,20.86,2.06,Similar climate (within 5°C),4,2,0,6
+WC-1970,1970,Men,ROU,Romania,UEFA,9.99,20.86,10.87,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-1970,1970,Men,SLV,El Salvador,CONCACAF,26.02,20.86,-5.16,Cooler host (5°C+ colder than home),3,0,0,0
+WC-1970,1970,Men,SUN,Soviet Union,UEFA,-3.52,20.86,24.38,Warmer host (5°C+ hotter than home),4,2,1,7
+WC-1970,1970,Men,SWE,Sweden,UEFA,3.79,20.86,17.07,Warmer host (5°C+ hotter than home),3,1,1,4
+WC-1970,1970,Men,URY,Uruguay,CONMEBOL,17.51,20.86,3.35,Similar climate (within 5°C),6,2,1,7
+WC-1974,1974,Men,ARG,Argentina,CONMEBOL,14.69,9.4,-5.29,Cooler host (5°C+ colder than home),6,1,2,5
+WC-1974,1974,Men,AUS,Australia,AFC,22.17,9.4,-12.77,Cooler host (5°C+ colder than home),3,0,1,1
+WC-1974,1974,Men,BGR,Bulgaria,UEFA,11.44,9.4,-2.04,Similar climate (within 5°C),3,0,2,2
+WC-1974,1974,Men,BRA,Brazil,CONMEBOL,25.0,9.4,-15.6,Cooler host (5°C+ colder than home),7,3,2,11
+WC-1974,1974,Men,CHL,Chile,CONMEBOL,9.09,9.4,0.31,Similar climate (within 5°C),3,0,2,2
+WC-1974,1974,Men,COD,Zaire,CAF,24.09,9.4,-14.69,Cooler host (5°C+ colder than home),3,0,0,0
+WC-1974,1974,Men,DDR,East Germany,UEFA,9.4,9.4,0.0,Similar climate (within 5°C),6,2,2,8
+WC-1974,1974,Men,HTI,Haiti,CONCACAF,25.0,9.4,-15.6,Cooler host (5°C+ colder than home),3,0,0,0
+WC-1974,1974,Men,ITA,Italy,UEFA,13.1,9.4,-3.7,Similar climate (within 5°C),3,1,1,4
+WC-1974,1974,Men,NLD,Netherlands,UEFA,10.47,9.4,-1.07,Similar climate (within 5°C),7,5,1,16
+WC-1974,1974,Men,POL,Poland,UEFA,8.75,9.4,0.65,Similar climate (within 5°C),7,6,0,18
+WC-1974,1974,Men,SCO,Scotland,UEFA,9.42,9.4,-0.02,Similar climate (within 5°C),3,1,2,5
+WC-1974,1974,Men,SWE,Sweden,UEFA,3.79,9.4,5.61,Warmer host (5°C+ hotter than home),6,2,2,8
+WC-1974,1974,Men,URY,Uruguay,CONMEBOL,17.51,9.4,-8.11,Cooler host (5°C+ colder than home),3,0,1,1
+WC-1974,1974,Men,YUG,Yugoslavia,UEFA,11.17,9.4,-1.77,Similar climate (within 5°C),6,1,2,5
+WC-1978,1978,Men,AUT,Austria,UEFA,6.86,14.69,7.83,Warmer host (5°C+ hotter than home),6,3,0,9
+WC-1978,1978,Men,BRA,Brazil,CONMEBOL,25.0,14.69,-10.31,Cooler host (5°C+ colder than home),7,4,3,15
+WC-1978,1978,Men,DEU,West Germany,UEFA,9.4,14.69,5.29,Warmer host (5°C+ hotter than home),6,1,4,7
+WC-1978,1978,Men,ESP,Spain,UEFA,14.18,14.69,0.51,Similar climate (within 5°C),3,1,1,4
+WC-1978,1978,Men,FRA,France,UEFA,13.44,14.69,1.25,Similar climate (within 5°C),3,1,0,3
+WC-1978,1978,Men,HUN,Hungary,UEFA,11.3,14.69,3.39,Similar climate (within 5°C),3,0,0,0
+WC-1978,1978,Men,IRN,Iran,AFC,18.33,14.69,-3.64,Similar climate (within 5°C),3,0,1,1
+WC-1978,1978,Men,ITA,Italy,UEFA,13.1,14.69,1.59,Similar climate (within 5°C),7,4,1,13
+WC-1978,1978,Men,MEX,Mexico,CONCACAF,20.86,14.69,-6.17,Cooler host (5°C+ colder than home),3,0,0,0
+WC-1978,1978,Men,NLD,Netherlands,UEFA,10.47,14.69,4.22,Similar climate (within 5°C),7,3,2,11
+WC-1978,1978,Men,PER,Peru,CONMEBOL,18.8,14.69,-4.11,Similar climate (within 5°C),6,2,1,7
+WC-1978,1978,Men,POL,Poland,UEFA,8.75,14.69,5.94,Warmer host (5°C+ hotter than home),6,3,1,10
+WC-1978,1978,Men,SCO,Scotland,UEFA,9.42,14.69,5.27,Warmer host (5°C+ hotter than home),3,1,1,4
+WC-1978,1978,Men,SWE,Sweden,UEFA,3.79,14.69,10.9,Warmer host (5°C+ hotter than home),3,0,1,1
+WC-1978,1978,Men,TUN,Tunisia,CAF,20.27,14.69,-5.58,Cooler host (5°C+ colder than home),3,1,1,4
+WC-1982,1982,Men,ARG,Argentina,CONMEBOL,14.69,14.18,-0.51,Similar climate (within 5°C),5,2,0,6
+WC-1982,1982,Men,AUT,Austria,UEFA,6.86,14.18,7.32,Warmer host (5°C+ hotter than home),5,2,1,7
+WC-1982,1982,Men,BEL,Belgium,UEFA,10.31,14.18,3.87,Similar climate (within 5°C),5,2,1,7
+WC-1982,1982,Men,BRA,Brazil,CONMEBOL,25.0,14.18,-10.82,Cooler host (5°C+ colder than home),5,4,0,12
+WC-1982,1982,Men,CHL,Chile,CONMEBOL,9.09,14.18,5.09,Warmer host (5°C+ hotter than home),3,0,0,0
+WC-1982,1982,Men,CMR,Cameroon,CAF,24.55,14.18,-10.37,Cooler host (5°C+ colder than home),3,0,3,3
+WC-1982,1982,Men,CSK,Czechoslovakia,UEFA,8.55,14.18,5.63,Warmer host (5°C+ hotter than home),3,0,2,2
+WC-1982,1982,Men,DEU,West Germany,UEFA,9.4,14.18,4.78,Similar climate (within 5°C),7,4,1,11
+WC-1982,1982,Men,DZA,Algeria,CAF,23.71,14.18,-9.53,Cooler host (5°C+ colder than home),3,2,0,6
+WC-1982,1982,Men,ENG,England,UEFA,9.42,14.18,4.76,Similar climate (within 5°C),5,3,2,11
+WC-1982,1982,Men,FRA,France,UEFA,13.44,14.18,0.74,Similar climate (within 5°C),7,3,1,11
+WC-1982,1982,Men,HND,Honduras,CONCACAF,23.5,14.18,-9.32,Cooler host (5°C+ colder than home),3,0,2,2
+WC-1982,1982,Men,HUN,Hungary,UEFA,11.3,14.18,2.88,Similar climate (within 5°C),3,1,1,4
+WC-1982,1982,Men,ITA,Italy,UEFA,13.1,14.18,1.08,Similar climate (within 5°C),7,4,3,15
+WC-1982,1982,Men,KWT,Kuwait,AFC,26.22,14.18,-12.04,Cooler host (5°C+ colder than home),3,0,1,1
+WC-1982,1982,Men,NIR,Northern Ireland,UEFA,9.42,14.18,4.76,Similar climate (within 5°C),5,1,3,6
+WC-1982,1982,Men,NZL,New Zealand,OFC,10.36,14.18,3.82,Similar climate (within 5°C),3,0,0,0
+WC-1982,1982,Men,PER,Peru,CONMEBOL,18.8,14.18,-4.62,Similar climate (within 5°C),3,0,2,2
+WC-1982,1982,Men,POL,Poland,UEFA,8.75,14.18,5.43,Warmer host (5°C+ hotter than home),7,3,3,12
+WC-1982,1982,Men,SCO,Scotland,UEFA,9.42,14.18,4.76,Similar climate (within 5°C),3,1,1,4
+WC-1982,1982,Men,SLV,El Salvador,CONCACAF,26.02,14.18,-11.84,Cooler host (5°C+ colder than home),3,0,0,0
+WC-1982,1982,Men,SUN,Soviet Union,UEFA,-3.52,14.18,17.7,Warmer host (5°C+ hotter than home),5,2,2,8
+WC-1982,1982,Men,YUG,Yugoslavia,UEFA,11.17,14.18,3.01,Similar climate (within 5°C),3,1,1,4
+WC-1986,1986,Men,ARG,Argentina,CONMEBOL,14.69,20.86,6.17,Warmer host (5°C+ hotter than home),7,6,1,19
+WC-1986,1986,Men,BEL,Belgium,UEFA,10.31,20.86,10.55,Warmer host (5°C+ hotter than home),7,3,1,8
+WC-1986,1986,Men,BGR,Bulgaria,UEFA,11.44,20.86,9.42,Warmer host (5°C+ hotter than home),4,0,2,2
+WC-1986,1986,Men,BRA,Brazil,CONMEBOL,25.0,20.86,-4.14,Similar climate (within 5°C),5,4,0,13
+WC-1986,1986,Men,CAN,Canada,CONCACAF,-3.7,20.86,24.56,Warmer host (5°C+ hotter than home),3,0,0,0
+WC-1986,1986,Men,DEU,West Germany,UEFA,9.4,20.86,11.46,Warmer host (5°C+ hotter than home),7,4,1,11
+WC-1986,1986,Men,DNK,Denmark,UEFA,8.89,20.86,11.97,Warmer host (5°C+ hotter than home),4,3,0,9
+WC-1986,1986,Men,DZA,Algeria,CAF,23.71,20.86,-2.85,Similar climate (within 5°C),3,0,1,1
+WC-1986,1986,Men,ENG,England,UEFA,9.42,20.86,11.44,Warmer host (5°C+ hotter than home),5,2,1,7
+WC-1986,1986,Men,ESP,Spain,UEFA,14.18,20.86,6.68,Warmer host (5°C+ hotter than home),5,3,0,10
+WC-1986,1986,Men,FRA,France,UEFA,13.44,20.86,7.42,Warmer host (5°C+ hotter than home),7,5,1,14
+WC-1986,1986,Men,HUN,Hungary,UEFA,11.3,20.86,9.56,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-1986,1986,Men,IRQ,Iraq,AFC,23.04,20.86,-2.18,Similar climate (within 5°C),3,0,0,0
+WC-1986,1986,Men,ITA,Italy,UEFA,13.1,20.86,7.76,Warmer host (5°C+ hotter than home),4,1,2,5
+WC-1986,1986,Men,KOR,South Korea,AFC,12.41,20.86,8.45,Warmer host (5°C+ hotter than home),3,0,1,1
+WC-1986,1986,Men,MAR,Morocco,CAF,18.44,20.86,2.42,Similar climate (within 5°C),4,1,2,5
+WC-1986,1986,Men,NIR,Northern Ireland,UEFA,9.42,20.86,11.44,Warmer host (5°C+ hotter than home),3,0,1,1
+WC-1986,1986,Men,POL,Poland,UEFA,8.75,20.86,12.11,Warmer host (5°C+ hotter than home),4,1,1,4
+WC-1986,1986,Men,PRT,Portugal,UEFA,15.34,20.86,5.52,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-1986,1986,Men,PRY,Paraguay,CONMEBOL,23.9,20.86,-3.04,Similar climate (within 5°C),4,1,2,5
+WC-1986,1986,Men,SCO,Scotland,UEFA,9.42,20.86,11.44,Warmer host (5°C+ hotter than home),3,0,1,1
+WC-1986,1986,Men,SUN,Soviet Union,UEFA,-3.52,20.86,24.38,Warmer host (5°C+ hotter than home),4,2,1,7
+WC-1986,1986,Men,URY,Uruguay,CONMEBOL,17.51,20.86,3.35,Similar climate (within 5°C),4,0,2,2
+WC-1990,1990,Men,ARE,United Arab Emirates,AFC,28.04,13.1,-14.94,Cooler host (5°C+ colder than home),3,0,0,0
+WC-1990,1990,Men,ARG,Argentina,CONMEBOL,14.69,13.1,-1.59,Similar climate (within 5°C),7,4,1,9
+WC-1990,1990,Men,AUT,Austria,UEFA,6.86,13.1,6.24,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-1990,1990,Men,BEL,Belgium,UEFA,10.31,13.1,2.79,Similar climate (within 5°C),4,2,0,6
+WC-1990,1990,Men,BRA,Brazil,CONMEBOL,25.0,13.1,-11.9,Cooler host (5°C+ colder than home),4,3,0,9
+WC-1990,1990,Men,CMR,Cameroon,CAF,24.55,13.1,-11.45,Cooler host (5°C+ colder than home),5,3,0,9
+WC-1990,1990,Men,COL,Colombia,CONMEBOL,23.86,13.1,-10.76,Cooler host (5°C+ colder than home),4,1,1,4
+WC-1990,1990,Men,CRI,Costa Rica,CONCACAF,23.01,13.1,-9.91,Cooler host (5°C+ colder than home),4,2,0,6
+WC-1990,1990,Men,CSK,Czechoslovakia,UEFA,8.55,13.1,4.55,Similar climate (within 5°C),5,3,0,9
+WC-1990,1990,Men,DEU,West Germany,UEFA,9.4,13.1,3.7,Similar climate (within 5°C),7,6,1,17
+WC-1990,1990,Men,EGY,Egypt,CAF,23.05,13.1,-9.95,Cooler host (5°C+ colder than home),3,0,2,2
+WC-1990,1990,Men,ENG,England,UEFA,9.42,13.1,3.68,Similar climate (within 5°C),7,3,2,12
+WC-1990,1990,Men,ESP,Spain,UEFA,14.18,13.1,-1.08,Similar climate (within 5°C),4,2,1,7
+WC-1990,1990,Men,IRL,Republic of Ireland,UEFA,9.87,13.1,3.23,Similar climate (within 5°C),5,1,3,4
+WC-1990,1990,Men,KOR,South Korea,AFC,12.41,13.1,0.69,Similar climate (within 5°C),3,0,0,0
+WC-1990,1990,Men,NLD,Netherlands,UEFA,10.47,13.1,2.63,Similar climate (within 5°C),4,0,3,3
+WC-1990,1990,Men,ROU,Romania,UEFA,9.99,13.1,3.11,Similar climate (within 5°C),4,1,1,5
+WC-1990,1990,Men,SCO,Scotland,UEFA,9.42,13.1,3.68,Similar climate (within 5°C),3,1,0,3
+WC-1990,1990,Men,SUN,Soviet Union,UEFA,-3.52,13.1,16.62,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-1990,1990,Men,SWE,Sweden,UEFA,3.79,13.1,9.31,Warmer host (5°C+ hotter than home),3,0,0,0
+WC-1990,1990,Men,URY,Uruguay,CONMEBOL,17.51,13.1,-4.41,Similar climate (within 5°C),4,1,1,4
+WC-1990,1990,Men,USA,United States,CONCACAF,9.59,13.1,3.51,Similar climate (within 5°C),3,0,0,0
+WC-1990,1990,Men,YUG,Yugoslavia,UEFA,11.17,13.1,1.93,Similar climate (within 5°C),5,3,0,10
+WC-1991,1991,Women,BRA,Brazil,CONMEBOL,25.0,7.19,-17.81,Cooler host (5°C+ colder than home),3,1,0,3
+WC-1991,1991,Women,DEU,Germany,UEFA,9.4,7.19,-2.21,Similar climate (within 5°C),6,4,0,12
+WC-1991,1991,Women,DNK,Denmark,UEFA,8.89,7.19,-1.7,Similar climate (within 5°C),4,1,1,4
+WC-1991,1991,Women,ITA,Italy,UEFA,13.1,7.19,-5.91,Cooler host (5°C+ colder than home),4,2,0,6
+WC-1991,1991,Women,JPN,Japan,AFC,12.0,7.19,-4.81,Similar climate (within 5°C),3,0,0,0
+WC-1991,1991,Women,NGA,Nigeria,CAF,27.06,7.19,-19.87,Cooler host (5°C+ colder than home),3,0,0,0
+WC-1991,1991,Women,NOR,Norway,UEFA,0.86,7.19,6.33,Warmer host (5°C+ hotter than home),6,4,0,12
+WC-1991,1991,Women,NZL,New Zealand,OFC,10.36,7.19,-3.17,Similar climate (within 5°C),3,0,0,0
+WC-1991,1991,Women,SWE,Sweden,UEFA,3.79,7.19,3.4,Similar climate (within 5°C),6,4,0,12
+WC-1991,1991,Women,USA,United States,CONCACAF,9.59,7.19,-2.4,Similar climate (within 5°C),6,6,0,18
+WC-1994,1994,Men,ARG,Argentina,CONMEBOL,14.69,9.59,-5.1,Cooler host (5°C+ colder than home),4,2,0,6
+WC-1994,1994,Men,BEL,Belgium,UEFA,10.31,9.59,-0.72,Similar climate (within 5°C),4,2,0,6
+WC-1994,1994,Men,BGR,Bulgaria,UEFA,11.44,9.59,-1.85,Similar climate (within 5°C),7,4,0,10
+WC-1994,1994,Men,BOL,Bolivia,CONMEBOL,20.27,9.59,-10.68,Cooler host (5°C+ colder than home),3,0,1,1
+WC-1994,1994,Men,BRA,Brazil,CONMEBOL,25.0,9.59,-15.41,Cooler host (5°C+ colder than home),7,6,1,17
+WC-1994,1994,Men,CHE,Switzerland,UEFA,5.58,9.59,4.01,Similar climate (within 5°C),4,1,1,4
+WC-1994,1994,Men,CMR,Cameroon,CAF,24.55,9.59,-14.96,Cooler host (5°C+ colder than home),3,0,1,1
+WC-1994,1994,Men,COL,Colombia,CONMEBOL,23.86,9.59,-14.27,Cooler host (5°C+ colder than home),3,1,0,3
+WC-1994,1994,Men,DEU,Germany,UEFA,9.4,9.59,0.19,Similar climate (within 5°C),5,3,1,10
+WC-1994,1994,Men,ESP,Spain,UEFA,14.18,9.59,-4.59,Similar climate (within 5°C),5,2,2,8
+WC-1994,1994,Men,GRC,Greece,UEFA,14.95,9.59,-5.36,Cooler host (5°C+ colder than home),3,0,0,0
+WC-1994,1994,Men,IRL,Republic of Ireland,UEFA,9.87,9.59,-0.28,Similar climate (within 5°C),4,1,1,4
+WC-1994,1994,Men,ITA,Italy,UEFA,13.1,9.59,-3.51,Similar climate (within 5°C),7,4,1,14
+WC-1994,1994,Men,KOR,South Korea,AFC,12.41,9.59,-2.82,Similar climate (within 5°C),3,0,2,2
+WC-1994,1994,Men,MAR,Morocco,CAF,18.44,9.59,-8.85,Cooler host (5°C+ colder than home),3,0,0,0
+WC-1994,1994,Men,MEX,Mexico,CONCACAF,20.86,9.59,-11.27,Cooler host (5°C+ colder than home),4,1,1,5
+WC-1994,1994,Men,NGA,Nigeria,CAF,27.06,9.59,-17.47,Cooler host (5°C+ colder than home),4,2,0,6
+WC-1994,1994,Men,NLD,Netherlands,UEFA,10.47,9.59,-0.88,Similar climate (within 5°C),5,3,0,9
+WC-1994,1994,Men,NOR,Norway,UEFA,0.86,9.59,8.73,Warmer host (5°C+ hotter than home),3,1,1,4
+WC-1994,1994,Men,ROU,Romania,UEFA,9.99,9.59,-0.4,Similar climate (within 5°C),5,3,0,10
+WC-1994,1994,Men,RUS,Russia,UEFA,-3.52,9.59,13.11,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-1994,1994,Men,SAU,Saudi Arabia,AFC,25.99,9.59,-16.4,Cooler host (5°C+ colder than home),4,2,0,6
+WC-1994,1994,Men,SWE,Sweden,UEFA,3.79,9.59,5.8,Warmer host (5°C+ hotter than home),7,4,2,12
+WC-1995,1995,Women,AUS,Australia,AFC,22.17,3.79,-18.38,Cooler host (5°C+ colder than home),3,0,0,0
+WC-1995,1995,Women,BRA,Brazil,CONMEBOL,25.0,3.79,-21.21,Cooler host (5°C+ colder than home),3,1,0,3
+WC-1995,1995,Women,CAN,Canada,CONCACAF,-3.7,3.79,7.49,Warmer host (5°C+ hotter than home),3,0,1,1
+WC-1995,1995,Women,CHN,China,AFC,7.19,3.79,-3.4,Similar climate (within 5°C),6,3,1,8
+WC-1995,1995,Women,DEU,Germany,UEFA,9.4,3.79,-5.61,Cooler host (5°C+ colder than home),6,4,0,12
+WC-1995,1995,Women,DNK,Denmark,UEFA,8.89,3.79,-5.1,Cooler host (5°C+ colder than home),4,1,0,3
+WC-1995,1995,Women,ENG,England,UEFA,9.42,3.79,-5.63,Cooler host (5°C+ colder than home),4,2,0,6
+WC-1995,1995,Women,JPN,Japan,AFC,12.0,3.79,-8.21,Cooler host (5°C+ colder than home),4,1,0,3
+WC-1995,1995,Women,NGA,Nigeria,CAF,27.06,3.79,-23.27,Cooler host (5°C+ colder than home),3,0,1,1
+WC-1995,1995,Women,NOR,Norway,UEFA,0.86,3.79,2.93,Similar climate (within 5°C),6,6,0,18
+WC-1995,1995,Women,USA,United States,CONCACAF,9.59,3.79,-5.8,Cooler host (5°C+ colder than home),6,4,1,13
+WC-1998,1998,Men,ARG,Argentina,CONMEBOL,14.69,13.44,-1.25,Similar climate (within 5°C),5,4,0,10
+WC-1998,1998,Men,AUT,Austria,UEFA,6.86,13.44,6.58,Warmer host (5°C+ hotter than home),3,0,2,2
+WC-1998,1998,Men,BEL,Belgium,UEFA,10.31,13.44,3.13,Similar climate (within 5°C),3,0,3,3
+WC-1998,1998,Men,BGR,Bulgaria,UEFA,11.44,13.44,2.0,Similar climate (within 5°C),3,0,1,1
+WC-1998,1998,Men,BRA,Brazil,CONMEBOL,25.0,13.44,-11.56,Cooler host (5°C+ colder than home),7,5,0,13
+WC-1998,1998,Men,CHL,Chile,CONMEBOL,9.09,13.44,4.35,Similar climate (within 5°C),4,0,3,3
+WC-1998,1998,Men,CMR,Cameroon,CAF,24.55,13.44,-11.11,Cooler host (5°C+ colder than home),3,0,2,2
+WC-1998,1998,Men,COL,Colombia,CONMEBOL,23.86,13.44,-10.42,Cooler host (5°C+ colder than home),3,1,0,3
+WC-1998,1998,Men,DEU,Germany,UEFA,9.4,13.44,4.04,Similar climate (within 5°C),5,3,1,10
+WC-1998,1998,Men,DNK,Denmark,UEFA,8.89,13.44,4.55,Similar climate (within 5°C),5,2,1,7
+WC-1998,1998,Men,ENG,England,UEFA,9.42,13.44,4.02,Similar climate (within 5°C),4,2,0,7
+WC-1998,1998,Men,ESP,Spain,UEFA,14.18,13.44,-0.74,Similar climate (within 5°C),3,1,1,4
+WC-1998,1998,Men,HRV,Croatia,UEFA,12.14,13.44,1.3,Similar climate (within 5°C),7,5,0,15
+WC-1998,1998,Men,IRN,Iran,AFC,18.33,13.44,-4.89,Similar climate (within 5°C),3,1,0,3
+WC-1998,1998,Men,ITA,Italy,UEFA,13.1,13.44,0.34,Similar climate (within 5°C),5,3,1,11
+WC-1998,1998,Men,JAM,Jamaica,CONCACAF,25.68,13.44,-12.24,Cooler host (5°C+ colder than home),3,1,0,3
+WC-1998,1998,Men,JPN,Japan,AFC,12.0,13.44,1.44,Similar climate (within 5°C),3,0,0,0
+WC-1998,1998,Men,KOR,South Korea,AFC,12.41,13.44,1.03,Similar climate (within 5°C),3,0,1,1
+WC-1998,1998,Men,MAR,Morocco,CAF,18.44,13.44,-5.0,Cooler host (5°C+ colder than home),3,1,1,4
+WC-1998,1998,Men,MEX,Mexico,CONCACAF,20.86,13.44,-7.42,Cooler host (5°C+ colder than home),4,1,2,5
+WC-1998,1998,Men,NGA,Nigeria,CAF,27.06,13.44,-13.62,Cooler host (5°C+ colder than home),4,2,0,6
+WC-1998,1998,Men,NLD,Netherlands,UEFA,10.47,13.44,2.97,Similar climate (within 5°C),7,3,2,12
+WC-1998,1998,Men,NOR,Norway,UEFA,0.86,13.44,12.58,Warmer host (5°C+ hotter than home),4,1,2,5
+WC-1998,1998,Men,PRY,Paraguay,CONMEBOL,23.9,13.44,-10.46,Cooler host (5°C+ colder than home),4,1,2,5
+WC-1998,1998,Men,ROU,Romania,UEFA,9.99,13.44,3.45,Similar climate (within 5°C),4,2,1,7
+WC-1998,1998,Men,SAU,Saudi Arabia,AFC,25.99,13.44,-12.55,Cooler host (5°C+ colder than home),3,0,1,1
+WC-1998,1998,Men,SCO,Scotland,UEFA,9.42,13.44,4.02,Similar climate (within 5°C),3,0,1,1
+WC-1998,1998,Men,TUN,Tunisia,CAF,20.27,13.44,-6.83,Cooler host (5°C+ colder than home),3,0,1,1
+WC-1998,1998,Men,USA,United States,CONCACAF,9.59,13.44,3.85,Similar climate (within 5°C),3,0,0,0
+WC-1998,1998,Men,YUG,Yugoslavia,UEFA,11.17,13.44,2.27,Similar climate (within 5°C),4,2,1,7
+WC-1998,1998,Men,ZAF,South Africa,CAF,17.91,13.44,-4.47,Similar climate (within 5°C),3,0,2,2
+WC-1999,1999,Women,AUS,Australia,AFC,22.17,9.59,-12.58,Cooler host (5°C+ colder than home),3,0,1,1
+WC-1999,1999,Women,BRA,Brazil,CONMEBOL,25.0,9.59,-15.41,Cooler host (5°C+ colder than home),6,4,1,11
+WC-1999,1999,Women,CAN,Canada,CONCACAF,-3.7,9.59,13.29,Warmer host (5°C+ hotter than home),3,0,1,1
+WC-1999,1999,Women,CHN,China,AFC,7.19,9.59,2.4,Similar climate (within 5°C),6,5,0,16
+WC-1999,1999,Women,DEU,Germany,UEFA,9.4,9.59,0.19,Similar climate (within 5°C),4,1,2,5
+WC-1999,1999,Women,DNK,Denmark,UEFA,8.89,9.59,0.7,Similar climate (within 5°C),3,0,0,0
+WC-1999,1999,Women,GHA,Ghana,CAF,27.38,9.59,-17.79,Cooler host (5°C+ colder than home),3,0,1,1
+WC-1999,1999,Women,ITA,Italy,UEFA,13.1,9.59,-3.51,Similar climate (within 5°C),3,1,1,4
+WC-1999,1999,Women,JPN,Japan,AFC,12.0,9.59,-2.41,Similar climate (within 5°C),3,0,1,1
+WC-1999,1999,Women,MEX,Mexico,CONCACAF,20.86,9.59,-11.27,Cooler host (5°C+ colder than home),3,0,0,0
+WC-1999,1999,Women,NGA,Nigeria,CAF,27.06,9.59,-17.47,Cooler host (5°C+ colder than home),4,2,0,6
+WC-1999,1999,Women,NOR,Norway,UEFA,0.86,9.59,8.73,Warmer host (5°C+ hotter than home),6,4,0,13
+WC-1999,1999,Women,PRK,North Korea,AFC,7.17,9.59,2.42,Similar climate (within 5°C),3,1,0,3
+WC-1999,1999,Women,RUS,Russia,UEFA,-3.52,9.59,13.11,Warmer host (5°C+ hotter than home),4,2,0,6
+WC-1999,1999,Women,SWE,Sweden,UEFA,3.79,9.59,5.8,Warmer host (5°C+ hotter than home),4,2,0,6
+WC-2002,2002,Men,ARG,Argentina,CONMEBOL,14.69,12.205,-2.48,Similar climate (within 5°C),3,1,1,4
+WC-2002,2002,Men,BEL,Belgium,UEFA,10.31,12.205,1.89,Similar climate (within 5°C),4,1,2,5
+WC-2002,2002,Men,BRA,Brazil,CONMEBOL,25.0,12.205,-12.8,Cooler host (5°C+ colder than home),7,7,0,21
+WC-2002,2002,Men,CHN,China,AFC,7.19,12.205,5.01,Warmer host (5°C+ hotter than home),3,0,0,0
+WC-2002,2002,Men,CMR,Cameroon,CAF,24.55,12.205,-12.34,Cooler host (5°C+ colder than home),3,1,1,4
+WC-2002,2002,Men,CRI,Costa Rica,CONCACAF,23.01,12.205,-10.81,Cooler host (5°C+ colder than home),3,1,1,4
+WC-2002,2002,Men,DEU,Germany,UEFA,9.4,12.205,2.8,Similar climate (within 5°C),7,5,1,16
+WC-2002,2002,Men,DNK,Denmark,UEFA,8.89,12.205,3.31,Similar climate (within 5°C),4,2,1,7
+WC-2002,2002,Men,ECU,Ecuador,CONMEBOL,20.6,12.205,-8.4,Cooler host (5°C+ colder than home),3,1,0,3
+WC-2002,2002,Men,ENG,England,UEFA,9.42,12.205,2.78,Similar climate (within 5°C),5,2,2,8
+WC-2002,2002,Men,ESP,Spain,UEFA,14.18,12.205,-1.97,Similar climate (within 5°C),5,4,0,11
+WC-2002,2002,Men,FRA,France,UEFA,13.44,12.205,-1.23,Similar climate (within 5°C),3,0,1,1
+WC-2002,2002,Men,HRV,Croatia,UEFA,12.14,12.205,0.06,Similar climate (within 5°C),3,1,0,3
+WC-2002,2002,Men,IRL,Republic of Ireland,UEFA,9.87,12.205,2.34,Similar climate (within 5°C),4,1,2,6
+WC-2002,2002,Men,ITA,Italy,UEFA,13.1,12.205,-0.89,Similar climate (within 5°C),4,1,1,4
+WC-2002,2002,Men,MEX,Mexico,CONCACAF,20.86,12.205,-8.65,Cooler host (5°C+ colder than home),4,2,1,7
+WC-2002,2002,Men,NGA,Nigeria,CAF,27.06,12.205,-14.85,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2002,2002,Men,POL,Poland,UEFA,8.75,12.205,3.46,Similar climate (within 5°C),3,1,0,3
+WC-2002,2002,Men,PRT,Portugal,UEFA,15.34,12.205,-3.14,Similar climate (within 5°C),3,1,0,3
+WC-2002,2002,Men,PRY,Paraguay,CONMEBOL,23.9,12.205,-11.69,Cooler host (5°C+ colder than home),4,1,1,4
+WC-2002,2002,Men,RUS,Russia,UEFA,-3.52,12.205,15.72,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-2002,2002,Men,SAU,Saudi Arabia,AFC,25.99,12.205,-13.78,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2002,2002,Men,SEN,Senegal,CAF,28.74,12.205,-16.53,Cooler host (5°C+ colder than home),5,2,2,8
+WC-2002,2002,Men,SVN,Slovenia,UEFA,10.19,12.205,2.02,Similar climate (within 5°C),3,0,0,0
+WC-2002,2002,Men,SWE,Sweden,UEFA,3.79,12.205,8.41,Warmer host (5°C+ hotter than home),4,1,2,5
+WC-2002,2002,Men,TUN,Tunisia,CAF,20.27,12.205,-8.06,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2002,2002,Men,TUR,Turkey,UEFA,11.64,12.205,0.56,Similar climate (within 5°C),7,4,1,13
+WC-2002,2002,Men,URY,Uruguay,CONMEBOL,17.51,12.205,-5.31,Cooler host (5°C+ colder than home),3,0,2,2
+WC-2002,2002,Men,USA,United States,CONCACAF,9.59,12.205,2.62,Similar climate (within 5°C),5,2,1,7
+WC-2002,2002,Men,ZAF,South Africa,CAF,17.91,12.205,-5.7,Cooler host (5°C+ colder than home),3,1,1,4
+WC-2003,2003,Women,ARG,Argentina,CONMEBOL,14.69,9.59,-5.1,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2003,2003,Women,AUS,Australia,AFC,22.17,9.59,-12.58,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2003,2003,Women,BRA,Brazil,CONMEBOL,25.0,9.59,-15.41,Cooler host (5°C+ colder than home),4,2,1,7
+WC-2003,2003,Women,CAN,Canada,CONCACAF,-3.7,9.59,13.29,Warmer host (5°C+ hotter than home),6,3,0,9
+WC-2003,2003,Women,CHN,China,AFC,7.19,9.59,2.4,Similar climate (within 5°C),4,2,1,7
+WC-2003,2003,Women,DEU,Germany,UEFA,9.4,9.59,0.19,Similar climate (within 5°C),6,6,0,18
+WC-2003,2003,Women,FRA,France,UEFA,13.44,9.59,-3.85,Similar climate (within 5°C),3,1,1,4
+WC-2003,2003,Women,GHA,Ghana,CAF,27.38,9.59,-17.79,Cooler host (5°C+ colder than home),3,1,0,3
+WC-2003,2003,Women,JPN,Japan,AFC,12.0,9.59,-2.41,Similar climate (within 5°C),3,1,0,3
+WC-2003,2003,Women,KOR,South Korea,AFC,12.41,9.59,-2.82,Similar climate (within 5°C),3,0,0,0
+WC-2003,2003,Women,NGA,Nigeria,CAF,27.06,9.59,-17.47,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2003,2003,Women,NOR,Norway,UEFA,0.86,9.59,8.73,Warmer host (5°C+ hotter than home),4,2,0,6
+WC-2003,2003,Women,PRK,North Korea,AFC,7.17,9.59,2.42,Similar climate (within 5°C),3,1,0,3
+WC-2003,2003,Women,RUS,Russia,UEFA,-3.52,9.59,13.11,Warmer host (5°C+ hotter than home),4,2,0,6
+WC-2003,2003,Women,SWE,Sweden,UEFA,3.79,9.59,5.8,Warmer host (5°C+ hotter than home),6,4,0,12
+WC-2006,2006,Men,AGO,Angola,CAF,22.23,9.4,-12.83,Cooler host (5°C+ colder than home),3,0,2,2
+WC-2006,2006,Men,ARG,Argentina,CONMEBOL,14.69,9.4,-5.29,Cooler host (5°C+ colder than home),5,3,1,11
+WC-2006,2006,Men,AUS,Australia,AFC,22.17,9.4,-12.77,Cooler host (5°C+ colder than home),4,1,1,4
+WC-2006,2006,Men,BRA,Brazil,CONMEBOL,25.0,9.4,-15.6,Cooler host (5°C+ colder than home),5,4,0,12
+WC-2006,2006,Men,CHE,Switzerland,UEFA,5.58,9.4,3.82,Similar climate (within 5°C),4,2,1,8
+WC-2006,2006,Men,CIV,Ivory Coast,CAF,26.37,9.4,-16.97,Cooler host (5°C+ colder than home),3,1,0,3
+WC-2006,2006,Men,CRI,Costa Rica,CONCACAF,23.01,9.4,-13.61,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2006,2006,Men,CZE,Czech Republic,UEFA,8.55,9.4,0.85,Similar climate (within 5°C),3,1,0,3
+WC-2006,2006,Men,ECU,Ecuador,CONMEBOL,20.6,9.4,-11.2,Cooler host (5°C+ colder than home),4,2,0,6
+WC-2006,2006,Men,ENG,England,UEFA,9.42,9.4,-0.02,Similar climate (within 5°C),5,3,1,11
+WC-2006,2006,Men,ESP,Spain,UEFA,14.18,9.4,-4.78,Similar climate (within 5°C),4,3,0,9
+WC-2006,2006,Men,FRA,France,UEFA,13.44,9.4,-4.04,Similar climate (within 5°C),7,4,2,15
+WC-2006,2006,Men,GHA,Ghana,CAF,27.38,9.4,-17.98,Cooler host (5°C+ colder than home),4,2,0,6
+WC-2006,2006,Men,HRV,Croatia,UEFA,12.14,9.4,-2.74,Similar climate (within 5°C),3,0,2,2
+WC-2006,2006,Men,IRN,Iran,AFC,18.33,9.4,-8.93,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2006,2006,Men,ITA,Italy,UEFA,13.1,9.4,-3.7,Similar climate (within 5°C),7,6,1,17
+WC-2006,2006,Men,JPN,Japan,AFC,12.0,9.4,-2.6,Similar climate (within 5°C),3,0,1,1
+WC-2006,2006,Men,KOR,South Korea,AFC,12.41,9.4,-3.01,Similar climate (within 5°C),3,1,1,4
+WC-2006,2006,Men,MEX,Mexico,CONCACAF,20.86,9.4,-11.46,Cooler host (5°C+ colder than home),4,1,1,4
+WC-2006,2006,Men,NLD,Netherlands,UEFA,10.47,9.4,-1.07,Similar climate (within 5°C),4,2,1,7
+WC-2006,2006,Men,POL,Poland,UEFA,8.75,9.4,0.65,Similar climate (within 5°C),3,1,0,3
+WC-2006,2006,Men,PRT,Portugal,UEFA,15.34,9.4,-5.94,Cooler host (5°C+ colder than home),7,5,0,13
+WC-2006,2006,Men,PRY,Paraguay,CONMEBOL,23.9,9.4,-14.5,Cooler host (5°C+ colder than home),3,1,0,3
+WC-2006,2006,Men,SAU,Saudi Arabia,AFC,25.99,9.4,-16.59,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2006,2006,Men,SCG,Serbia and Montenegro,UEFA,11.17,9.4,-1.77,Similar climate (within 5°C),3,0,0,0
+WC-2006,2006,Men,SWE,Sweden,UEFA,3.79,9.4,5.61,Warmer host (5°C+ hotter than home),4,1,2,5
+WC-2006,2006,Men,TGO,Togo,CAF,26.92,9.4,-17.52,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2006,2006,Men,TTO,Trinidad and Tobago,CONCACAF,26.19,9.4,-16.79,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2006,2006,Men,TUN,Tunisia,CAF,20.27,9.4,-10.87,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2006,2006,Men,UKR,Ukraine,UEFA,9.18,9.4,0.22,Similar climate (within 5°C),5,3,0,7
+WC-2006,2006,Men,USA,United States,CONCACAF,9.59,9.4,-0.19,Similar climate (within 5°C),3,0,1,1
+WC-2007,2007,Women,ARG,Argentina,CONMEBOL,14.69,7.19,-7.5,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2007,2007,Women,AUS,Australia,AFC,22.17,7.19,-14.98,Cooler host (5°C+ colder than home),4,1,2,5
+WC-2007,2007,Women,BRA,Brazil,CONMEBOL,25.0,7.19,-17.81,Cooler host (5°C+ colder than home),6,5,0,15
+WC-2007,2007,Women,CAN,Canada,CONCACAF,-3.7,7.19,10.89,Warmer host (5°C+ hotter than home),3,1,1,4
+WC-2007,2007,Women,DEU,Germany,UEFA,9.4,7.19,-2.21,Similar climate (within 5°C),6,5,1,16
+WC-2007,2007,Women,DNK,Denmark,UEFA,8.89,7.19,-1.7,Similar climate (within 5°C),3,1,0,3
+WC-2007,2007,Women,ENG,England,UEFA,9.42,7.19,-2.23,Similar climate (within 5°C),4,1,2,5
+WC-2007,2007,Women,GHA,Ghana,CAF,27.38,7.19,-20.19,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2007,2007,Women,JPN,Japan,AFC,12.0,7.19,-4.81,Similar climate (within 5°C),3,1,1,4
+WC-2007,2007,Women,NGA,Nigeria,CAF,27.06,7.19,-19.87,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2007,2007,Women,NOR,Norway,UEFA,0.86,7.19,6.33,Warmer host (5°C+ hotter than home),6,3,1,10
+WC-2007,2007,Women,NZL,New Zealand,OFC,10.36,7.19,-3.17,Similar climate (within 5°C),3,0,0,0
+WC-2007,2007,Women,PRK,North Korea,AFC,7.17,7.19,0.02,Similar climate (within 5°C),4,1,1,4
+WC-2007,2007,Women,SWE,Sweden,UEFA,3.79,7.19,3.4,Similar climate (within 5°C),3,1,1,4
+WC-2007,2007,Women,USA,United States,CONCACAF,9.59,7.19,-2.4,Similar climate (within 5°C),6,4,1,13
+WC-2010,2010,Men,ARG,Argentina,CONMEBOL,14.69,17.91,3.22,Similar climate (within 5°C),5,4,0,12
+WC-2010,2010,Men,AUS,Australia,AFC,22.17,17.91,-4.26,Similar climate (within 5°C),3,1,1,4
+WC-2010,2010,Men,BRA,Brazil,CONMEBOL,25.0,17.91,-7.09,Cooler host (5°C+ colder than home),5,3,1,10
+WC-2010,2010,Men,CHE,Switzerland,UEFA,5.58,17.91,12.33,Warmer host (5°C+ hotter than home),3,1,1,4
+WC-2010,2010,Men,CHL,Chile,CONMEBOL,9.09,17.91,8.82,Warmer host (5°C+ hotter than home),4,2,0,6
+WC-2010,2010,Men,CIV,Ivory Coast,CAF,26.37,17.91,-8.46,Cooler host (5°C+ colder than home),3,1,1,4
+WC-2010,2010,Men,CMR,Cameroon,CAF,24.55,17.91,-6.64,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2010,2010,Men,DEU,Germany,UEFA,9.4,17.91,8.51,Warmer host (5°C+ hotter than home),7,5,0,15
+WC-2010,2010,Men,DNK,Denmark,UEFA,8.89,17.91,9.02,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-2010,2010,Men,DZA,Algeria,CAF,23.71,17.91,-5.8,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2010,2010,Men,ENG,England,UEFA,9.42,17.91,8.49,Warmer host (5°C+ hotter than home),4,1,2,5
+WC-2010,2010,Men,ESP,Spain,UEFA,14.18,17.91,3.73,Similar climate (within 5°C),7,6,0,18
+WC-2010,2010,Men,FRA,France,UEFA,13.44,17.91,4.47,Similar climate (within 5°C),3,0,1,1
+WC-2010,2010,Men,GHA,Ghana,CAF,27.38,17.91,-9.47,Cooler host (5°C+ colder than home),5,2,1,8
+WC-2010,2010,Men,GRC,Greece,UEFA,14.95,17.91,2.96,Similar climate (within 5°C),3,1,0,3
+WC-2010,2010,Men,HND,Honduras,CONCACAF,23.5,17.91,-5.59,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2010,2010,Men,ITA,Italy,UEFA,13.1,17.91,4.81,Similar climate (within 5°C),3,0,2,2
+WC-2010,2010,Men,JPN,Japan,AFC,12.0,17.91,5.91,Warmer host (5°C+ hotter than home),4,2,0,7
+WC-2010,2010,Men,KOR,South Korea,AFC,12.41,17.91,5.5,Warmer host (5°C+ hotter than home),4,1,1,4
+WC-2010,2010,Men,MEX,Mexico,CONCACAF,20.86,17.91,-2.95,Similar climate (within 5°C),4,1,1,4
+WC-2010,2010,Men,NGA,Nigeria,CAF,27.06,17.91,-9.15,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2010,2010,Men,NLD,Netherlands,UEFA,10.47,17.91,7.44,Warmer host (5°C+ hotter than home),7,6,0,18
+WC-2010,2010,Men,NZL,New Zealand,OFC,10.36,17.91,7.55,Warmer host (5°C+ hotter than home),3,0,3,3
+WC-2010,2010,Men,PRK,North Korea,AFC,7.17,17.91,10.74,Warmer host (5°C+ hotter than home),3,0,0,0
+WC-2010,2010,Men,PRT,Portugal,UEFA,15.34,17.91,2.57,Similar climate (within 5°C),4,1,2,5
+WC-2010,2010,Men,PRY,Paraguay,CONMEBOL,23.9,17.91,-5.99,Cooler host (5°C+ colder than home),5,2,2,6
+WC-2010,2010,Men,SRB,Serbia,UEFA,11.17,17.91,6.74,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-2010,2010,Men,SVK,Slovakia,UEFA,8.66,17.91,9.25,Warmer host (5°C+ hotter than home),4,1,1,4
+WC-2010,2010,Men,SVN,Slovenia,UEFA,10.19,17.91,7.72,Warmer host (5°C+ hotter than home),3,1,1,4
+WC-2010,2010,Men,URY,Uruguay,CONMEBOL,17.51,17.91,0.4,Similar climate (within 5°C),7,4,1,11
+WC-2010,2010,Men,USA,United States,CONCACAF,9.59,17.91,8.32,Warmer host (5°C+ hotter than home),4,1,2,5
+WC-2011,2011,Women,AUS,Australia,AFC,22.17,9.4,-12.77,Cooler host (5°C+ colder than home),4,2,0,6
+WC-2011,2011,Women,BRA,Brazil,CONMEBOL,25.0,9.4,-15.6,Cooler host (5°C+ colder than home),4,3,0,10
+WC-2011,2011,Women,CAN,Canada,CONCACAF,-3.7,9.4,13.1,Warmer host (5°C+ hotter than home),3,0,0,0
+WC-2011,2011,Women,COL,Colombia,CONMEBOL,23.86,9.4,-14.46,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2011,2011,Women,ENG,England,UEFA,9.42,9.4,-0.02,Similar climate (within 5°C),4,2,1,8
+WC-2011,2011,Women,FRA,France,UEFA,13.44,9.4,-4.04,Similar climate (within 5°C),6,3,0,7
+WC-2011,2011,Women,GNQ,Equatorial Guinea,CAF,23.77,9.4,-14.37,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2011,2011,Women,JPN,Japan,AFC,12.0,9.4,-2.6,Similar climate (within 5°C),6,5,0,13
+WC-2011,2011,Women,MEX,Mexico,CONCACAF,20.86,9.4,-11.46,Cooler host (5°C+ colder than home),3,0,2,2
+WC-2011,2011,Women,NGA,Nigeria,CAF,27.06,9.4,-17.66,Cooler host (5°C+ colder than home),3,1,0,3
+WC-2011,2011,Women,NOR,Norway,UEFA,0.86,9.4,8.54,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-2011,2011,Women,NZL,New Zealand,OFC,10.36,9.4,-0.96,Similar climate (within 5°C),3,0,1,1
+WC-2011,2011,Women,PRK,North Korea,AFC,7.17,9.4,2.23,Similar climate (within 5°C),3,0,1,1
+WC-2011,2011,Women,SWE,Sweden,UEFA,3.79,9.4,5.61,Warmer host (5°C+ hotter than home),6,5,0,15
+WC-2011,2011,Women,USA,United States,CONCACAF,9.59,9.4,-0.19,Similar climate (within 5°C),6,4,0,11
+WC-2014,2014,Men,ARG,Argentina,CONMEBOL,14.69,25.0,10.31,Warmer host (5°C+ hotter than home),7,6,0,16
+WC-2014,2014,Men,AUS,Australia,AFC,22.17,25.0,2.83,Similar climate (within 5°C),3,0,0,0
+WC-2014,2014,Men,BEL,Belgium,UEFA,10.31,25.0,14.69,Warmer host (5°C+ hotter than home),5,4,0,12
+WC-2014,2014,Men,BIH,Bosnia and Herzegovina,UEFA,10.32,25.0,14.68,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-2014,2014,Men,CHE,Switzerland,UEFA,5.58,25.0,19.42,Warmer host (5°C+ hotter than home),4,2,0,6
+WC-2014,2014,Men,CHL,Chile,CONMEBOL,9.09,25.0,15.91,Warmer host (5°C+ hotter than home),4,2,0,7
+WC-2014,2014,Men,CIV,Ivory Coast,CAF,26.37,25.0,-1.37,Similar climate (within 5°C),3,1,0,3
+WC-2014,2014,Men,CMR,Cameroon,CAF,24.55,25.0,0.45,Similar climate (within 5°C),3,0,0,0
+WC-2014,2014,Men,COL,Colombia,CONMEBOL,23.86,25.0,1.14,Similar climate (within 5°C),5,4,0,12
+WC-2014,2014,Men,CRI,Costa Rica,CONCACAF,23.01,25.0,1.99,Similar climate (within 5°C),5,3,1,9
+WC-2014,2014,Men,DEU,Germany,UEFA,9.4,25.0,15.6,Warmer host (5°C+ hotter than home),7,6,1,19
+WC-2014,2014,Men,DZA,Algeria,CAF,23.71,25.0,1.29,Similar climate (within 5°C),4,1,1,4
+WC-2014,2014,Men,ECU,Ecuador,CONMEBOL,20.6,25.0,4.4,Similar climate (within 5°C),3,1,1,4
+WC-2014,2014,Men,ENG,England,UEFA,9.42,25.0,15.58,Warmer host (5°C+ hotter than home),3,0,1,1
+WC-2014,2014,Men,ESP,Spain,UEFA,14.18,25.0,10.82,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-2014,2014,Men,FRA,France,UEFA,13.44,25.0,11.56,Warmer host (5°C+ hotter than home),5,3,1,10
+WC-2014,2014,Men,GHA,Ghana,CAF,27.38,25.0,-2.38,Similar climate (within 5°C),3,0,1,1
+WC-2014,2014,Men,GRC,Greece,UEFA,14.95,25.0,10.05,Warmer host (5°C+ hotter than home),4,1,1,5
+WC-2014,2014,Men,HND,Honduras,CONCACAF,23.5,25.0,1.5,Similar climate (within 5°C),3,0,0,0
+WC-2014,2014,Men,HRV,Croatia,UEFA,12.14,25.0,12.86,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-2014,2014,Men,IRN,Iran,AFC,18.33,25.0,6.67,Warmer host (5°C+ hotter than home),3,0,1,1
+WC-2014,2014,Men,ITA,Italy,UEFA,13.1,25.0,11.9,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-2014,2014,Men,JPN,Japan,AFC,12.0,25.0,13.0,Warmer host (5°C+ hotter than home),3,0,1,1
+WC-2014,2014,Men,KOR,South Korea,AFC,12.41,25.0,12.59,Warmer host (5°C+ hotter than home),3,0,1,1
+WC-2014,2014,Men,MEX,Mexico,CONCACAF,20.86,25.0,4.14,Similar climate (within 5°C),4,2,1,7
+WC-2014,2014,Men,NGA,Nigeria,CAF,27.06,25.0,-2.06,Similar climate (within 5°C),4,1,1,4
+WC-2014,2014,Men,NLD,Netherlands,UEFA,10.47,25.0,14.53,Warmer host (5°C+ hotter than home),7,6,0,17
+WC-2014,2014,Men,PRT,Portugal,UEFA,15.34,25.0,9.66,Warmer host (5°C+ hotter than home),3,1,1,4
+WC-2014,2014,Men,RUS,Russia,UEFA,-3.52,25.0,28.52,Warmer host (5°C+ hotter than home),3,0,2,2
+WC-2014,2014,Men,URY,Uruguay,CONMEBOL,17.51,25.0,7.49,Warmer host (5°C+ hotter than home),4,2,0,6
+WC-2014,2014,Men,USA,United States,CONCACAF,9.59,25.0,15.41,Warmer host (5°C+ hotter than home),4,1,1,4
+WC-2015,2015,Women,AUS,Australia,AFC,22.17,-3.7,-25.87,Cooler host (5°C+ colder than home),5,2,1,7
+WC-2015,2015,Women,BRA,Brazil,CONMEBOL,25.0,-3.7,-28.7,Cooler host (5°C+ colder than home),4,3,0,9
+WC-2015,2015,Women,CHE,Switzerland,UEFA,5.58,-3.7,-9.28,Cooler host (5°C+ colder than home),4,1,0,3
+WC-2015,2015,Women,CHN,China,AFC,7.19,-3.7,-10.89,Cooler host (5°C+ colder than home),5,2,1,7
+WC-2015,2015,Women,CIV,Ivory Coast,CAF,26.37,-3.7,-30.07,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2015,2015,Women,CMR,Cameroon,CAF,24.55,-3.7,-28.25,Cooler host (5°C+ colder than home),4,2,0,6
+WC-2015,2015,Women,COL,Colombia,CONMEBOL,23.86,-3.7,-27.56,Cooler host (5°C+ colder than home),4,1,1,4
+WC-2015,2015,Women,CRI,Costa Rica,CONCACAF,23.01,-3.7,-26.71,Cooler host (5°C+ colder than home),3,0,2,2
+WC-2015,2015,Women,DEU,Germany,UEFA,9.4,-3.7,-13.1,Cooler host (5°C+ colder than home),7,4,1,11
+WC-2015,2015,Women,ECU,Ecuador,CONMEBOL,20.6,-3.7,-24.3,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2015,2015,Women,ENG,England,UEFA,9.42,-3.7,-13.12,Cooler host (5°C+ colder than home),7,5,0,15
+WC-2015,2015,Women,ESP,Spain,UEFA,14.18,-3.7,-17.88,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2015,2015,Women,FRA,France,UEFA,13.44,-3.7,-17.14,Cooler host (5°C+ colder than home),5,3,0,10
+WC-2015,2015,Women,JPN,Japan,AFC,12.0,-3.7,-15.7,Cooler host (5°C+ colder than home),7,6,0,18
+WC-2015,2015,Women,KOR,South Korea,AFC,12.41,-3.7,-16.11,Cooler host (5°C+ colder than home),4,1,1,4
+WC-2015,2015,Women,MEX,Mexico,CONCACAF,20.86,-3.7,-24.56,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2015,2015,Women,NGA,Nigeria,CAF,27.06,-3.7,-30.76,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2015,2015,Women,NLD,Netherlands,UEFA,10.47,-3.7,-14.17,Cooler host (5°C+ colder than home),4,1,1,4
+WC-2015,2015,Women,NOR,Norway,UEFA,0.86,-3.7,-4.56,Similar climate (within 5°C),4,2,1,7
+WC-2015,2015,Women,NZL,New Zealand,OFC,10.36,-3.7,-14.06,Cooler host (5°C+ colder than home),3,0,2,2
+WC-2015,2015,Women,SWE,Sweden,UEFA,3.79,-3.7,-7.49,Cooler host (5°C+ colder than home),4,0,3,3
+WC-2015,2015,Women,THA,Thailand,AFC,26.37,-3.7,-30.07,Cooler host (5°C+ colder than home),3,1,0,3
+WC-2015,2015,Women,USA,United States,CONCACAF,9.59,-3.7,-13.29,Cooler host (5°C+ colder than home),7,6,1,19
+WC-2018,2018,Men,ARG,Argentina,CONMEBOL,14.69,-3.52,-18.21,Cooler host (5°C+ colder than home),4,1,1,4
+WC-2018,2018,Men,AUS,Australia,AFC,22.17,-3.52,-25.69,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2018,2018,Men,BEL,Belgium,UEFA,10.31,-3.52,-13.83,Cooler host (5°C+ colder than home),7,6,0,18
+WC-2018,2018,Men,BRA,Brazil,CONMEBOL,25.0,-3.52,-28.52,Cooler host (5°C+ colder than home),5,3,1,10
+WC-2018,2018,Men,CHE,Switzerland,UEFA,5.58,-3.52,-9.1,Cooler host (5°C+ colder than home),4,1,2,5
+WC-2018,2018,Men,COL,Colombia,CONMEBOL,23.86,-3.52,-27.38,Cooler host (5°C+ colder than home),4,2,0,7
+WC-2018,2018,Men,CRI,Costa Rica,CONCACAF,23.01,-3.52,-26.53,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2018,2018,Men,DEU,Germany,UEFA,9.4,-3.52,-12.92,Cooler host (5°C+ colder than home),3,1,0,3
+WC-2018,2018,Men,DNK,Denmark,UEFA,8.89,-3.52,-12.41,Cooler host (5°C+ colder than home),4,1,2,6
+WC-2018,2018,Men,EGY,Egypt,CAF,23.05,-3.52,-26.57,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2018,2018,Men,ENG,England,UEFA,9.42,-3.52,-12.94,Cooler host (5°C+ colder than home),7,4,0,10
+WC-2018,2018,Men,ESP,Spain,UEFA,14.18,-3.52,-17.7,Cooler host (5°C+ colder than home),4,1,2,6
+WC-2018,2018,Men,FRA,France,UEFA,13.44,-3.52,-16.96,Cooler host (5°C+ colder than home),7,6,1,19
+WC-2018,2018,Men,HRV,Croatia,UEFA,12.14,-3.52,-15.66,Cooler host (5°C+ colder than home),7,6,0,14
+WC-2018,2018,Men,IRN,Iran,AFC,18.33,-3.52,-21.85,Cooler host (5°C+ colder than home),3,1,1,4
+WC-2018,2018,Men,ISL,Iceland,UEFA,1.82,-3.52,-5.34,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2018,2018,Men,JPN,Japan,AFC,12.0,-3.52,-15.52,Cooler host (5°C+ colder than home),4,1,1,4
+WC-2018,2018,Men,KOR,South Korea,AFC,12.41,-3.52,-15.93,Cooler host (5°C+ colder than home),3,1,0,3
+WC-2018,2018,Men,MAR,Morocco,CAF,18.44,-3.52,-21.96,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2018,2018,Men,MEX,Mexico,CONCACAF,20.86,-3.52,-24.38,Cooler host (5°C+ colder than home),4,2,0,6
+WC-2018,2018,Men,NGA,Nigeria,CAF,27.06,-3.52,-30.58,Cooler host (5°C+ colder than home),3,1,0,3
+WC-2018,2018,Men,PAN,Panama,CONCACAF,24.9,-3.52,-28.42,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2018,2018,Men,PER,Peru,CONMEBOL,18.8,-3.52,-22.32,Cooler host (5°C+ colder than home),3,1,0,3
+WC-2018,2018,Men,POL,Poland,UEFA,8.75,-3.52,-12.27,Cooler host (5°C+ colder than home),3,1,0,3
+WC-2018,2018,Men,PRT,Portugal,UEFA,15.34,-3.52,-18.86,Cooler host (5°C+ colder than home),4,1,2,5
+WC-2018,2018,Men,SAU,Saudi Arabia,AFC,25.99,-3.52,-29.51,Cooler host (5°C+ colder than home),3,1,0,3
+WC-2018,2018,Men,SEN,Senegal,CAF,28.74,-3.52,-32.26,Cooler host (5°C+ colder than home),3,1,1,4
+WC-2018,2018,Men,SRB,Serbia,UEFA,11.17,-3.52,-14.69,Cooler host (5°C+ colder than home),3,1,0,3
+WC-2018,2018,Men,SWE,Sweden,UEFA,3.79,-3.52,-7.31,Cooler host (5°C+ colder than home),5,3,0,9
+WC-2018,2018,Men,TUN,Tunisia,CAF,20.27,-3.52,-23.79,Cooler host (5°C+ colder than home),3,1,0,3
+WC-2018,2018,Men,URY,Uruguay,CONMEBOL,17.51,-3.52,-21.03,Cooler host (5°C+ colder than home),5,4,0,12
+WC-2019,2019,Women,ARG,Argentina,CONMEBOL,14.69,13.44,-1.25,Similar climate (within 5°C),3,0,2,2
+WC-2019,2019,Women,AUS,Australia,AFC,22.17,13.44,-8.73,Cooler host (5°C+ colder than home),4,2,0,7
+WC-2019,2019,Women,BRA,Brazil,CONMEBOL,25.0,13.44,-11.56,Cooler host (5°C+ colder than home),4,2,0,6
+WC-2019,2019,Women,CAN,Canada,CONCACAF,-3.7,13.44,17.14,Warmer host (5°C+ hotter than home),4,2,0,6
+WC-2019,2019,Women,CHL,Chile,CONMEBOL,9.09,13.44,4.35,Similar climate (within 5°C),3,1,0,3
+WC-2019,2019,Women,CHN,China,AFC,7.19,13.44,6.25,Warmer host (5°C+ hotter than home),4,1,1,4
+WC-2019,2019,Women,CMR,Cameroon,CAF,24.55,13.44,-11.11,Cooler host (5°C+ colder than home),4,1,0,3
+WC-2019,2019,Women,DEU,Germany,UEFA,9.4,13.44,4.04,Similar climate (within 5°C),5,4,0,12
+WC-2019,2019,Women,ENG,England,UEFA,9.42,13.44,4.02,Similar climate (within 5°C),7,5,0,15
+WC-2019,2019,Women,ESP,Spain,UEFA,14.18,13.44,-0.74,Similar climate (within 5°C),4,1,1,4
+WC-2019,2019,Women,ITA,Italy,UEFA,13.1,13.44,0.34,Similar climate (within 5°C),5,3,0,9
+WC-2019,2019,Women,JAM,Jamaica,CONCACAF,25.68,13.44,-12.24,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2019,2019,Women,JPN,Japan,AFC,12.0,13.44,1.44,Similar climate (within 5°C),4,1,1,4
+WC-2019,2019,Women,KOR,South Korea,AFC,12.41,13.44,1.03,Similar climate (within 5°C),3,0,0,0
+WC-2019,2019,Women,NGA,Nigeria,CAF,27.06,13.44,-13.62,Cooler host (5°C+ colder than home),4,1,0,3
+WC-2019,2019,Women,NLD,Netherlands,UEFA,10.47,13.44,2.97,Similar climate (within 5°C),7,6,0,18
+WC-2019,2019,Women,NOR,Norway,UEFA,0.86,13.44,12.58,Warmer host (5°C+ hotter than home),5,3,0,7
+WC-2019,2019,Women,NZL,New Zealand,OFC,10.36,13.44,3.08,Similar climate (within 5°C),3,0,0,0
+WC-2019,2019,Women,SCO,Scotland,UEFA,9.42,13.44,4.02,Similar climate (within 5°C),3,0,1,1
+WC-2019,2019,Women,SWE,Sweden,UEFA,3.79,13.44,9.65,Warmer host (5°C+ hotter than home),7,5,0,15
+WC-2019,2019,Women,THA,Thailand,AFC,26.37,13.44,-12.93,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2019,2019,Women,USA,United States,CONCACAF,9.59,13.44,3.85,Similar climate (within 5°C),7,7,0,21
+WC-2019,2019,Women,ZAF,South Africa,CAF,17.91,13.44,-4.47,Similar climate (within 5°C),3,0,0,0
+WC-2022,2022,Men,ARG,Argentina,CONMEBOL,14.69,27.48,12.79,Warmer host (5°C+ hotter than home),7,6,0,14
+WC-2022,2022,Men,AUS,Australia,AFC,22.17,27.48,5.31,Warmer host (5°C+ hotter than home),4,2,0,6
+WC-2022,2022,Men,BEL,Belgium,UEFA,10.31,27.48,17.17,Warmer host (5°C+ hotter than home),3,1,1,4
+WC-2022,2022,Men,BRA,Brazil,CONMEBOL,25.0,27.48,2.48,Similar climate (within 5°C),5,3,0,10
+WC-2022,2022,Men,CAN,Canada,CONCACAF,-3.7,27.48,31.18,Warmer host (5°C+ hotter than home),3,0,0,0
+WC-2022,2022,Men,CHE,Switzerland,UEFA,5.58,27.48,21.9,Warmer host (5°C+ hotter than home),4,2,0,6
+WC-2022,2022,Men,CMR,Cameroon,CAF,24.55,27.48,2.93,Similar climate (within 5°C),3,1,1,4
+WC-2022,2022,Men,CRI,Costa Rica,CONCACAF,23.01,27.48,4.47,Similar climate (within 5°C),3,1,0,3
+WC-2022,2022,Men,DEU,Germany,UEFA,9.4,27.48,18.08,Warmer host (5°C+ hotter than home),3,1,1,4
+WC-2022,2022,Men,DNK,Denmark,UEFA,8.89,27.48,18.59,Warmer host (5°C+ hotter than home),3,0,1,1
+WC-2022,2022,Men,ECU,Ecuador,CONMEBOL,20.6,27.48,6.88,Warmer host (5°C+ hotter than home),3,1,1,4
+WC-2022,2022,Men,ENG,England,UEFA,9.42,27.48,18.06,Warmer host (5°C+ hotter than home),5,3,1,10
+WC-2022,2022,Men,ESP,Spain,UEFA,14.18,27.48,13.3,Warmer host (5°C+ hotter than home),4,1,1,5
+WC-2022,2022,Men,FRA,France,UEFA,13.44,27.48,14.04,Warmer host (5°C+ hotter than home),7,5,0,16
+WC-2022,2022,Men,GHA,Ghana,CAF,27.38,27.48,0.1,Similar climate (within 5°C),3,1,0,3
+WC-2022,2022,Men,HRV,Croatia,UEFA,12.14,27.48,15.34,Warmer host (5°C+ hotter than home),7,4,2,10
+WC-2022,2022,Men,IRN,Iran,AFC,18.33,27.48,9.15,Warmer host (5°C+ hotter than home),3,1,0,3
+WC-2022,2022,Men,JPN,Japan,AFC,12.0,27.48,15.48,Warmer host (5°C+ hotter than home),4,2,0,7
+WC-2022,2022,Men,KOR,South Korea,AFC,12.41,27.48,15.07,Warmer host (5°C+ hotter than home),4,1,1,4
+WC-2022,2022,Men,MAR,Morocco,CAF,18.44,27.48,9.04,Warmer host (5°C+ hotter than home),7,4,1,11
+WC-2022,2022,Men,MEX,Mexico,CONCACAF,20.86,27.48,6.62,Warmer host (5°C+ hotter than home),3,1,1,4
+WC-2022,2022,Men,NLD,Netherlands,UEFA,10.47,27.48,17.01,Warmer host (5°C+ hotter than home),5,3,1,11
+WC-2022,2022,Men,POL,Poland,UEFA,8.75,27.48,18.73,Warmer host (5°C+ hotter than home),4,1,1,4
+WC-2022,2022,Men,PRT,Portugal,UEFA,15.34,27.48,12.14,Warmer host (5°C+ hotter than home),5,3,0,9
+WC-2022,2022,Men,SAU,Saudi Arabia,AFC,25.99,27.48,1.49,Similar climate (within 5°C),3,1,0,3
+WC-2022,2022,Men,SEN,Senegal,CAF,28.74,27.48,-1.26,Similar climate (within 5°C),4,2,0,6
+WC-2022,2022,Men,SRB,Serbia,UEFA,11.17,27.48,16.31,Warmer host (5°C+ hotter than home),3,0,1,1
+WC-2022,2022,Men,TUN,Tunisia,CAF,20.27,27.48,7.21,Warmer host (5°C+ hotter than home),3,1,1,4
+WC-2022,2022,Men,URY,Uruguay,CONMEBOL,17.51,27.48,9.97,Warmer host (5°C+ hotter than home),3,1,1,4
+WC-2022,2022,Men,USA,United States,CONCACAF,9.59,27.48,17.89,Warmer host (5°C+ hotter than home),4,1,2,5
+WC-2022,2022,Men,WAL,Wales,UEFA,9.42,27.48,18.06,Warmer host (5°C+ hotter than home),3,0,1,1
+WC-2026,2026,Men,ARG,Argentina,CONMEBOL,14.69,8.916666666666666,-5.77,Cooler host (5°C+ colder than home),8,7,0,21
+WC-2026,2026,Men,AUS,Australia,AFC,22.17,8.916666666666666,-13.25,Cooler host (5°C+ colder than home),4,1,2,5
+WC-2026,2026,Men,AUT,Austria,UEFA,6.86,8.916666666666666,2.06,Similar climate (within 5°C),4,1,1,4
+WC-2026,2026,Men,BEL,Belgium,UEFA,10.31,8.916666666666666,-1.39,Similar climate (within 5°C),6,3,2,11
+WC-2026,2026,Men,BIH,Bosnia and Herzegovina,UEFA,10.32,8.916666666666666,-1.4,Similar climate (within 5°C),4,1,1,4
+WC-2026,2026,Men,BRA,Brazil,CONMEBOL,25.0,8.916666666666666,-16.08,Cooler host (5°C+ colder than home),5,3,1,10
+WC-2026,2026,Men,CHE,Switzerland,UEFA,5.58,8.916666666666666,3.34,Similar climate (within 5°C),6,4,1,11
+WC-2026,2026,Men,CIV,Ivory Coast,CAF,26.37,8.916666666666666,-17.45,Cooler host (5°C+ colder than home),4,2,0,6
+WC-2026,2026,Men,COD,Zaire,CAF,24.09,8.916666666666666,-15.17,Cooler host (5°C+ colder than home),4,1,1,4
+WC-2026,2026,Men,COL,Colombia,CONMEBOL,23.86,8.916666666666666,-14.94,Cooler host (5°C+ colder than home),5,3,1,11
+WC-2026,2026,Men,CPV,Cabo Verde,CAF,22.75,8.916666666666666,-13.83,Cooler host (5°C+ colder than home),4,0,3,3
+WC-2026,2026,Men,CZE,Czech Republic,UEFA,8.55,8.916666666666666,0.37,Similar climate (within 5°C),3,0,1,1
+WC-2026,2026,Men,DEU,Germany,UEFA,9.4,8.916666666666666,-0.48,Similar climate (within 5°C),4,3,0,7
+WC-2026,2026,Men,DZA,Algeria,CAF,23.71,8.916666666666666,-14.79,Cooler host (5°C+ colder than home),4,1,1,4
+WC-2026,2026,Men,ECU,Ecuador,CONMEBOL,20.6,8.916666666666666,-11.68,Cooler host (5°C+ colder than home),4,1,1,4
+WC-2026,2026,Men,EGY,Egypt,CAF,23.05,8.916666666666666,-14.13,Cooler host (5°C+ colder than home),5,1,3,6
+WC-2026,2026,Men,ENG,England,UEFA,9.42,8.916666666666666,-0.5,Similar climate (within 5°C),8,6,1,19
+WC-2026,2026,Men,ESP,Spain,UEFA,14.18,8.916666666666666,-5.26,Cooler host (5°C+ colder than home),8,7,1,22
+WC-2026,2026,Men,FRA,France,UEFA,13.44,8.916666666666666,-4.52,Similar climate (within 5°C),8,6,0,18
+WC-2026,2026,Men,GHA,Ghana,CAF,27.38,8.916666666666666,-18.46,Cooler host (5°C+ colder than home),5,1,1,4
+WC-2026,2026,Men,HRV,Croatia,UEFA,12.14,8.916666666666666,-3.22,Similar climate (within 5°C),4,2,0,6
+WC-2026,2026,Men,HTI,Haiti,CONCACAF,25.0,8.916666666666666,-16.08,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2026,2026,Men,IRN,Iran,AFC,18.33,8.916666666666666,-9.41,Cooler host (5°C+ colder than home),3,0,3,3
+WC-2026,2026,Men,IRQ,Iraq,AFC,23.04,8.916666666666666,-14.12,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2026,2026,Men,JOR,Jordan,AFC,19.38,8.916666666666666,-10.46,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2026,2026,Men,JPN,Japan,AFC,12.0,8.916666666666666,-3.08,Similar climate (within 5°C),4,1,2,5
+WC-2026,2026,Men,KOR,South Korea,AFC,12.41,8.916666666666666,-3.49,Similar climate (within 5°C),3,1,0,3
+WC-2026,2026,Men,MAR,Morocco,CAF,18.44,8.916666666666666,-9.52,Cooler host (5°C+ colder than home),6,4,1,11
+WC-2026,2026,Men,NLD,Netherlands,UEFA,10.47,8.916666666666666,-1.55,Similar climate (within 5°C),4,2,1,8
+WC-2026,2026,Men,NOR,Norway,UEFA,0.86,8.916666666666666,8.06,Warmer host (5°C+ hotter than home),6,4,0,12
+WC-2026,2026,Men,NZL,New Zealand,OFC,10.36,8.916666666666666,-1.44,Similar climate (within 5°C),3,0,1,1
+WC-2026,2026,Men,PAN,Panama,CONCACAF,24.9,8.916666666666666,-15.98,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2026,2026,Men,PRT,Portugal,UEFA,15.34,8.916666666666666,-6.42,Cooler host (5°C+ colder than home),5,2,2,8
+WC-2026,2026,Men,PRY,Paraguay,CONMEBOL,23.9,8.916666666666666,-14.98,Cooler host (5°C+ colder than home),5,1,1,5
+WC-2026,2026,Men,QAT,Qatar,AFC,27.48,8.916666666666666,-18.56,Cooler host (5°C+ colder than home),3,0,1,1
+WC-2026,2026,Men,SAU,Saudi Arabia,AFC,25.99,8.916666666666666,-17.07,Cooler host (5°C+ colder than home),3,0,2,2
+WC-2026,2026,Men,SCO,Scotland,UEFA,9.42,8.916666666666666,-0.5,Similar climate (within 5°C),3,1,0,3
+WC-2026,2026,Men,SEN,Senegal,CAF,28.74,8.916666666666666,-19.82,Cooler host (5°C+ colder than home),4,1,0,3
+WC-2026,2026,Men,SWE,Sweden,UEFA,3.79,8.916666666666666,5.13,Warmer host (5°C+ hotter than home),4,1,1,4
+WC-2026,2026,Men,TUN,Tunisia,CAF,20.27,8.916666666666666,-11.35,Cooler host (5°C+ colder than home),3,0,0,0
+WC-2026,2026,Men,TUR,Turkey,UEFA,11.64,8.916666666666666,-2.72,Similar climate (within 5°C),3,1,0,3
+WC-2026,2026,Men,URY,Uruguay,CONMEBOL,17.51,8.916666666666666,-8.59,Cooler host (5°C+ colder than home),3,0,2,2
+WC-2026,2026,Men,UZB,Uzbekistan,AFC,13.42,8.916666666666666,-4.5,Similar climate (within 5°C),2,0,0,0
+WC-2026,2026,Men,ZAF,South Africa,CAF,17.91,8.916666666666666,-8.99,Cooler host (5°C+ colder than home),4,1,1,4

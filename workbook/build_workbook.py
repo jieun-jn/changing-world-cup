@@ -541,7 +541,7 @@ dashboard("Dashboard: Home, money and people", "The Changing World Cup: does hom
 
 # =========================================================================== write
 def build():
-    wb = ET.Element("workbook", {"original-version": "18.1", "source-platform": "win", "version": "18.1"})
+    wb = ET.Element("workbook", {"original-version": "18.1", "source-build": "2018.1.0 (20181.18.0213.2045)", "source-platform": "win", "version": "18.1"})
     prefs = sub(wb, "preferences")
     sub(prefs, "preference", name="ui.encoding.shelf.height", value="24")
     sub(prefs, "preference", name="ui.shelf.height", value="26")

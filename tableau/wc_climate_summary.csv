@@ -1,0 +1,7 @@
+competition,climate_group,teams,matches,points,points_per_match,change_vs_similar
+Men,Cooler host (5°C+ colder than home),174,663,837,1.26,-0.087
+Men,Similar climate (within 5°C),203,801,1104,1.38,0.0
+Men,Warmer host (5°C+ hotter than home),133,533,752,1.41,0.022
+Women,Cooler host (5°C+ colder than home),60,234,272,1.16,-0.261
+Women,Similar climate (within 5°C),48,205,322,1.57,0.0
+Women,Warmer host (5°C+ hotter than home),19,87,136,1.56,-0.006

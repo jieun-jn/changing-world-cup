@@ -1,0 +1,10 @@
+"climate_group","group_label","outcome","outcome_matches","total_matches","share"
+"Cooler host (5°C+ colder than home)","Colder host than home (5°C+), 663 matches"," Won",237,663,0.3575
+"Cooler host (5°C+ colder than home)","Colder host than home (5°C+), 663 matches","Drew",134,663,0.2021
+"Cooler host (5°C+ colder than home)","Colder host than home (5°C+), 663 matches","Lost",292,663,0.4404
+"Similar climate (within 5°C)","Similar climate (within 5°C), 801 matches"," Won",320,801,0.3995
+"Similar climate (within 5°C)","Similar climate (within 5°C), 801 matches","Drew",154,801,0.1923
+"Similar climate (within 5°C)","Similar climate (within 5°C), 801 matches","Lost",327,801,0.4082
+"Warmer host (5°C+ hotter than home)","Warmer host than home (5°C+), 533 matches"," Won",223,533,0.4184
+"Warmer host (5°C+ hotter than home)","Warmer host than home (5°C+), 533 matches","Drew",96,533,0.1801
+"Warmer host (5°C+ hotter than home)","Warmer host than home (5°C+), 533 matches","Lost",214,533,0.4015

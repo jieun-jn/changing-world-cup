@@ -4,6 +4,10 @@ Sources (all free and public):
   - Fjelstul World Cup Database  https://github.com/jfjelstul/worldcup  (men's 1930-2022, women's 1991-2019)
   - Worldcup26 (FIFA Training Centre post-match reports)  https://github.com/Alamyy/Worldcup26  (men's 2026)
   - World Bank GDP (NY.GDP.MKTP.CD) and population (SP.POP.TOTL), via the github.com/datasets mirrors
+  - FIFA men's world ranking before 2022 and before 2026, from the Kaggle dataset
+    "Football - FIFA World Cup, 1930 - 2026" by piterfm
+    https://www.kaggle.com/datasets/piterfm/fifa-football-world-cup
+    (files fifa_ranking_2022-10-06.csv and fifa_ranking_2026-06-08.csv)
   - Optional: Our World in Data annual surface temperature CSV, if you put it in raw/temperature.csv
 
 Run in Colab or locally:  python build_dataset.py [raw_dir] [out_dir]
@@ -13,6 +17,7 @@ import os
 import sys
 import urllib.request
 
+import numpy as np
 import pandas as pd
 
 RAW = sys.argv[1] if len(sys.argv) > 1 else "raw"
@@ -29,6 +34,10 @@ SOURCES = {
     "ctx/pop.csv": "https://raw.githubusercontent.com/datasets/population/main/data/population.csv",
     "ctx/gdp.csv": "https://raw.githubusercontent.com/datasets/gdp/main/data/gdp.csv",
 }
+# FIFA ranking snapshots from Kaggle: {file: (ranking date, World Cup year it comes before)}.
+KAGGLE = "https://www.kaggle.com/api/v1/datasets/download/piterfm/fifa-football-world-cup/"
+RANKINGS = {"fifa_ranking_2022-10-06.csv": ("2022-10-06", 2022),
+            "fifa_ranking_2026-06-08.csv": ("2026-06-08", 2026)}
 
 
 def fetch():
@@ -38,6 +47,16 @@ def fetch():
             os.makedirs(os.path.dirname(path), exist_ok=True)
             print("downloading", url)
             urllib.request.urlretrieve(url, path)
+    for f in RANKINGS:
+        path = os.path.join(RAW, "kaggle", f)
+        if not os.path.exists(path):
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            try:
+                print("downloading", KAGGLE + f)
+                urllib.request.urlretrieve(KAGGLE + f, path)
+            except Exception as e:  # Kaggle may ask you to sign in
+                print(f"  could not download {f} ({e}). Download it from "
+                      f"https://www.kaggle.com/datasets/piterfm/fifa-football-world-cup into {os.path.dirname(path)}")
 
 
 def read(rel):
@@ -58,6 +77,15 @@ NEW_TEAMS = pd.DataFrame([
     ("JOR", "Jordan", "Asia", "AFC"),
     ("UZB", "Uzbekistan", "Asia", "AFC"),
 ], columns=["team_code", "team_name", "region_name", "confederation_code"])
+
+# Women's World Cups after Fjelstul's data ends (2019). 2023 was played; 2027 and 2031 are planned:
+# 2027 in Brazil with 32 teams, and FIFA approved 48 teams from 2031 (May 2025).
+EXTRA_TOURNAMENTS = pd.DataFrame([
+    ("WC-2023", 2023, "Women", "Australia, New Zealand", 32, 64, 164, "Spain", 2.56, "Played"),
+    ("WC-2027", 2027, "Women", "Brazil", 32, None, None, None, None, "Planned"),
+    ("WC-2031", 2031, "Women", "United States, Mexico, Costa Rica, Jamaica", 48, None, None, None, None, "Planned"),
+], columns=["tournament_id", "year", "competition", "host_country", "teams", "matches", "goals",
+            "champion", "goals_per_match", "status"])
 
 # Country used for GDP and population. Home nations use the UK; defunct states use
 # their main successor (flagged in econ_is_proxy so you can filter them out).
@@ -341,6 +369,143 @@ def build_econ_window(tt, cy, span=4):
     return rows.sort_values(["tournament_id", "team_code", "years_from_tournament"])
 
 
+# ------------------------------------------------------------- FIFA rankings (Q3)
+# FIFA codes that differ from the Fjelstul team codes used everywhere else.
+FIFA_TO_FJ = {**W26_TO_FJ,
+              "ANG": "AGO", "BUL": "BGR", "CHI": "CHL", "CRC": "CRI", "DEN": "DNK", "EQG": "GNQ",
+              "GRE": "GRC", "HON": "HND", "KUW": "KWT", "TOG": "TGO", "TPE": "TWN", "TRI": "TTO",
+              "UAE": "ARE"}
+
+
+def build_fifa_rankings(tt, teams):
+    """One row per team per ranking snapshot (2022 and 2026, 211 teams each).
+    Teams that played that World Cup carry their results, so one sheet can plot
+    pre-tournament rank against points earned. team_name matches wc_team_tournaments."""
+    out = []
+    for f, (date, year) in RANKINGS.items():
+        r = pd.read_csv(os.path.join(RAW, "kaggle", f))
+        r = r.rename(columns={"team": "fifa_name", "team_code": "fifa_code", "association": "confederation",
+                              "rank": "fifa_rank", "points": "fifa_points", "previous_rank": "fifa_previous_rank"})
+        r["team_code"] = r.fifa_code.map(FIFA_TO_FJ).fillna(r.fifa_code)
+        r["ranking_date"] = date
+        r["world_cup_year"] = year
+        wc = tt[(tt.year == year) & (tt.competition == "Men")][
+            ["team_code", "team_name", "matches", "wins", "draws", "goals_for", "goals_against",
+             "points", "best_stage_rank", "stage_reached", "is_host"]]
+        missing = set(wc.team_code) - set(r.team_code)
+        assert not missing, f"{year} World Cup teams with no FIFA ranking: {missing}"
+        r = r.merge(wc, how="left", on="team_code")
+        r["in_world_cup"] = r.team_name.notna()
+        # Name outside the World Cup: the dataset's name if the team ever played one, else FIFA's.
+        r["team_name"] = r.team_name.fillna(team_name(r.team_code, r.world_cup_year, teams)).fillna(r.fifa_name)
+        out.append(r)
+    r = pd.concat(out, ignore_index=True)
+    w = r.in_world_cup
+    r.loc[w, "losses"] = r.matches - r.wins - r.draws
+    r.loc[w, "goal_diff"] = r.goals_for - r.goals_against
+    r.loc[w, "points_per_match"] = (r.points / r.matches).round(2)
+    # Rank among the teams at that World Cup (1 = best ranked) and an underdog flag (bottom half of the field).
+    r.loc[w, "rank_in_field"] = r[w].groupby("world_cup_year").fifa_rank.rank(method="min")
+    field = r[w].groupby("world_cup_year").team_code.transform("count")
+    r.loc[w, "is_underdog"] = r.loc[w, "rank_in_field"] > field / 2
+    # Points expected from rank: a straight line of points on FIFA rank, fitted per World Cup.
+    for y, g in r[w].groupby("world_cup_year"):
+        slope, icept = np.polyfit(g.fifa_rank, g.points, 1)
+        r.loc[g.index, "expected_points"] = (icept + slope * g.fifa_rank).round(2)
+    r["points_vs_expected"] = (r.points - r.expected_points).round(2)
+    r.loc[w, "result_vs_rank"] = "As expected"
+    r.loc[r.points_vs_expected >= 2, "result_vs_rank"] = "Overperformed"
+    r.loc[r.points_vs_expected <= -2, "result_vs_rank"] = "Underperformed"
+    for c in ["rank_in_field", "matches", "wins", "draws", "losses", "goals_for", "goals_against", "goal_diff",
+              "points", "best_stage_rank"]:
+        r[c] = r[c].astype("Int64")
+    cols = ["world_cup_year", "ranking_date", "team_code", "team_name", "fifa_code", "fifa_name", "confederation",
+            "fifa_rank", "fifa_points", "fifa_previous_rank", "in_world_cup", "is_host", "rank_in_field",
+            "is_underdog", "matches", "wins", "draws", "losses", "goals_for", "goals_against", "goal_diff",
+            "points", "points_per_match", "best_stage_rank", "stage_reached", "expected_points",
+            "points_vs_expected", "result_vs_rank"]
+    return r[cols].sort_values(["world_cup_year", "fifa_rank"])
+
+
+# ------------------------------------------------------------- manager outcomes (Q17)
+def build_manager_outcomes(tt):
+    """Men's World Cups with manager data: share of matches won, drawn and lost, by manager origin.
+    One row per manager group x outcome, ready for a 100% stacked bar. The leading space in " Won"
+    makes Tableau sort the outcomes Won, Drew, Lost."""
+    t = tt[(tt.competition == "Men") & tt.foreign_manager.notna()].copy()
+    t["manager"] = t.foreign_manager.map({True: "Foreign manager", False: "Home-country manager"})
+    g = t.groupby("manager")[["matches", "wins", "draws"]].sum()
+    g["losses"] = g.matches - g.wins - g.draws
+    rows = []
+    for m, r in g.iterrows():
+        label = f"{m} ({r.matches:,} matches)"
+        for outcome, col in ((" Won", "wins"), ("Drew", "draws"), ("Lost", "losses")):
+            rows.append((m, label, outcome, int(r[col]), int(r.matches), round(r[col] / r.matches, 4)))
+    return pd.DataFrame(rows, columns=["manager", "manager_label", "outcome", "outcome_matches",
+                                       "total_matches", "share"])
+
+
+# ------------------------------------------------------------- climate (Q6, Q7)
+CLIMATE_GROUPS = ["Cooler host (5°C+ colder than home)", "Similar climate (within 5°C)",
+                  "Warmer host (5°C+ hotter than home)"]
+
+
+def build_climate(tt):
+    """Home climate vs host climate for every team that was not a host.
+    Temperature = Our World in Data average annual surface temperature, averaged over 1991-2020
+    (raw/temperature_normals.csv, one value per country). A tournament with several hosts uses their mean.
+    Returns the team-level table and a small summary (points per match by climate group) for the charts."""
+    temp = read("temperature_normals.csv").set_index("iso3").avg_temp_c_1991_2020
+    t = tt.copy()
+    t["home_temp_c"] = t.econ_iso3.map(temp)
+    host = t[t.is_host].groupby("tournament_id").home_temp_c.mean().rename("host_temp_c")
+    t = t.join(host, on="tournament_id")
+    t = t[~t.is_host & t.home_temp_c.notna() & t.host_temp_c.notna()].copy()
+    t["temp_gap_c"] = (t.host_temp_c - t.home_temp_c).round(2)
+    t["climate_group"] = CLIMATE_GROUPS[1]
+    t.loc[t.temp_gap_c <= -5, "climate_group"] = CLIMATE_GROUPS[0]
+    t.loc[t.temp_gap_c >= 5, "climate_group"] = CLIMATE_GROUPS[2]
+    team = t[["tournament_id", "year", "competition", "team_code", "team_name", "confederation", "home_temp_c",
+              "host_temp_c", "temp_gap_c", "climate_group", "matches", "wins", "draws", "points"]]
+    g = team.groupby(["competition", "climate_group"]).agg(
+        teams=("team_code", "size"), matches=("matches", "sum"), points=("points", "sum")).reset_index()
+    g["points_per_match"] = (g.points / g.matches).round(2)
+    similar = g[g.climate_group == CLIMATE_GROUPS[1]].set_index("competition").points_per_match
+    g["change_vs_similar"] = (g.points_per_match / g.competition.map(similar) - 1).round(3)
+    return team, g
+
+
+def climate_outcomes(team):
+    """Men's teams: share of matches won, drawn and lost by climate group (for a 100% stacked bar, Q6)."""
+    m = team[team.competition == "Men"]
+    g = m.groupby("climate_group")[["matches", "wins", "draws"]].sum()
+    g["losses"] = g.matches - g.wins - g.draws
+    short = {CLIMATE_GROUPS[0]: "Colder host than home (5°C+)", CLIMATE_GROUPS[1]: "Similar climate (within 5°C)",
+             CLIMATE_GROUPS[2]: "Warmer host than home (5°C+)"}
+    rows = []
+    for grp, r in g.iterrows():
+        label = f"{short[grp]}, {r.matches:,} matches"
+        for outcome, col in ((" Won", "wins"), ("Drew", "draws"), ("Lost", "losses")):
+            rows.append((grp, label, outcome, int(r[col]), int(r.matches), round(r[col] / r.matches, 4)))
+    return pd.DataFrame(rows, columns=["climate_group", "group_label", "outcome", "outcome_matches",
+                                       "total_matches", "share"])
+
+
+def climate_outcomes_by_sex(team):
+    """Men and women: won/drew/lost shares in a similar climate vs a host 5°C+ colder than home (Q7)."""
+    t = team[team.climate_group.isin(CLIMATE_GROUPS[:2])]
+    g = t.groupby(["competition", "climate_group"])[["matches", "wins", "draws"]].sum()
+    g["losses"] = g.matches - g.wins - g.draws
+    short = {CLIMATE_GROUPS[0]: "colder host (5°C+)", CLIMATE_GROUPS[1]: "similar climate"}
+    rows = []
+    for (comp, grp), r in g.iterrows():
+        label = f"{comp}, {short[grp]}, {r.matches:,} matches"
+        for outcome, col in ((" Won", "wins"), ("Drew", "draws"), ("Lost", "losses")):
+            rows.append((comp, grp, label, outcome, int(r[col]), int(r.matches), round(r[col] / r.matches, 4)))
+    return pd.DataFrame(rows, columns=["competition", "climate_group", "group_label", "outcome",
+                                       "outcome_matches", "total_matches", "share"])
+
+
 def main():
     fetch()
     os.makedirs(OUT, exist_ok=True)
@@ -360,6 +525,10 @@ def main():
     champs = tt[tt.champion][["tournament_id", "team_name"]].rename(columns={"team_name": "champion"})
     tours = tours.merge(champs, how="left", on="tournament_id")
     tours["goals_per_match"] = (tours.goals / tours.matches).round(2)
+    tours["status"] = "Played"
+    # Women's World Cups not in Fjelstul: 2023 (played) and the next two (planned, team counts set by FIFA).
+    tours = pd.concat([tours, EXTRA_TOURNAMENTS], ignore_index=True).sort_values(["year", "competition"])
+    tours[["matches", "goals"]] = tours[["matches", "goals"]].astype("Int64")
 
     out = {"wc_matches": matches, "wc_team_matches": tm, "wc_events": ev,
            "wc_team_tournaments": tt, "wc_tournaments": tours, "wc_teams": teams, "country_year": cy,
@@ -367,6 +536,22 @@ def main():
     for name, df in out.items():
         df.to_csv(os.path.join(OUT, f"{name}.csv"), index=False)
         print(f"{name}: {len(df):,} rows x {df.shape[1]} cols")
+
+    mo = build_manager_outcomes(tt)
+    mo.to_csv(os.path.join(OUT, "wc_manager_outcomes.csv"), index=False, quoting=2)  # quote text so " Won" keeps its space
+    print(f"wc_manager_outcomes: {len(mo):,} rows x {mo.shape[1]} cols")
+
+    if os.path.exists(os.path.join(RAW, "temperature_normals.csv")):
+        clim, clim_sum = build_climate(tt)
+        clim.to_csv(os.path.join(OUT, "wc_climate.csv"), index=False)
+        clim_sum.to_csv(os.path.join(OUT, "wc_climate_summary.csv"), index=False)
+        print(f"wc_climate: {len(clim):,} rows; wc_climate_summary: {len(clim_sum)} rows")
+        climate_outcomes(clim).to_csv(os.path.join(OUT, "wc_climate_outcomes.csv"), index=False, quoting=2)
+        climate_outcomes_by_sex(clim).to_csv(os.path.join(OUT, "wc_climate_outcomes_mw.csv"), index=False, quoting=2)
+
+    fifa = build_fifa_rankings(tt, teams)
+    fifa.to_csv(os.path.join(OUT, "fifa_rankings.csv"), index=False)
+    print(f"fifa_rankings: {len(fifa):,} rows x {fifa.shape[1]} cols")
 
 
 if __name__ == "__main__":
