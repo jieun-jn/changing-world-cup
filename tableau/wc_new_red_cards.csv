@@ -1,0 +1,7 @@
+group,group_label,outcome,count,total,share
+ Team with a player sent off, Team with a player sent off (142 team-matches), Won,24,142,0.169
+ Team with a player sent off, Team with a player sent off (142 team-matches),Drew,33,142,0.2324
+ Team with a player sent off, Team with a player sent off (142 team-matches),Lost,85,142,0.5986
+All teams in all matches,"All teams in all matches (2,704 team-matches)", Won,1075,2704,0.3976
+All teams in all matches,"All teams in all matches (2,704 team-matches)",Drew,554,2704,0.2049
+All teams in all matches,"All teams in all matches (2,704 team-matches)",Lost,1075,2704,0.3976

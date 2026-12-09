@@ -1,0 +1,7 @@
+group,group_label,outcome,count,total,share
+ Won first match, Won first match (181 teams), Reached the knockouts,157,181,0.8674
+ Won first match, Won first match (181 teams),Out in the group stage,24,181,0.1326
+Drew first match,Drew first match (118 teams), Reached the knockouts,70,118,0.5932
+Drew first match,Drew first match (118 teams),Out in the group stage,48,118,0.4068
+Lost first match,Lost first match (181 teams), Reached the knockouts,45,181,0.2486
+Lost first match,Lost first match (181 teams),Out in the group stage,136,181,0.7514
